@@ -255,8 +255,8 @@
         </div>
       </header>
     </div>
-<section id="best-picks" class="max-w-7xl mx-auto px-6 sm:px-8 py-24 border-t border-white/10">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-12">
+<section id="best-picks" class="max-w-7xl mx-auto px-6 sm:px-8 py-12 md:py-24 border-t border-white/10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 md:gap-8 mb-8 md:mb-12">
         <div>
           <p class="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">Featured · Best Picks</p>
           <h2 class="text-4xl sm:text-6xl font-normal tracking-tight text-foreground" style="font-family: 'Instrument Serif', serif;">
@@ -268,8 +268,18 @@
         </p>
       </div>
 
-      <!-- Year collection folders -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12" role="tablist" aria-label="Best picks by year">
+      <!-- Compact year tabs (phone): grid comes first, no big cards to scroll past -->
+      <style>
+        .best-year-compact[aria-selected="true"] { background: rgba(255,255,255,0.18); color: #fff; border-color: rgba(255,255,255,0.45); }
+      </style>
+      <div class="flex md:hidden items-center gap-2 mb-6" role="tablist" aria-label="Best picks by year">
+        <button type="button" role="tab" aria-selected="false" data-best-year="2024" class="best-year-tab best-year-compact rounded-full border border-white/15 px-5 py-2.5 text-sm text-white/80 transition-colors">2024 · 24</button>
+        <button type="button" role="tab" aria-selected="true" data-best-year="2025" class="best-year-tab best-year-compact rounded-full border border-white/15 px-5 py-2.5 text-sm text-white/80 transition-colors">2025 · 25</button>
+        <span class="rounded-full border border-white/10 px-5 py-2.5 text-sm text-white/40" aria-disabled="true">2026 · Soon</span>
+      </div>
+
+      <!-- Year collection folders (desktop) -->
+      <div class="hidden md:grid md:grid-cols-3 gap-6 mb-12" role="tablist" aria-label="Best picks by year">
         <button type="button" role="tab" aria-selected="false" data-best-year="2024" class="best-year-tab group relative overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[4/5] border border-white/10 bg-black/30 cursor-pointer text-left">
           <img src="https://drive.google.com/thumbnail?id=1IYOzAT5NmzVlvaNN9tbhvhTOA4xu_3sX&amp;sz=w800" alt="Two silhouetted figures with a bicycle against a purple and orange sunset" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
           <span class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col items-start justify-end p-6">
@@ -279,7 +289,7 @@
           </span>
         </button>
         <button type="button" role="tab" aria-selected="true" data-best-year="2025" class="best-year-tab group relative overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[4/5] border border-white/25 bg-black/30 cursor-pointer text-left">
-          <img src="../PXL_20250722_121904310.RAW-02.ORIGINAL.webp" alt="A boat with a bright red sail on a calm river, green banks beyond" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+          <img src="https://drive.google.com/thumbnail?id=1UF6pmLY7kXOsotVSaH_lUTJ53VZF7LXI&amp;sz=w800" alt="A graphic collage of a man with arms spread over strips of landscape photographs" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
           <span class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col items-start justify-end p-6">
             <span class="text-xs uppercase tracking-widest text-white/70">Best Picks</span>
             <span class="text-4xl text-foreground" style="font-family: 'Instrument Serif', serif;">2025</span>
@@ -624,7 +634,7 @@
         tabs.forEach(tab => tab.addEventListener('click', () => {
           const year = tab.dataset.bestYear;
           tabs.forEach(t => {
-            const active = t === tab;
+            const active = t.dataset.bestYear === year;
             t.setAttribute('aria-selected', active ? 'true' : 'false');
             t.classList.toggle('border-white/25', active);
             t.classList.toggle('border-white/10', !active);

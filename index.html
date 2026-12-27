@@ -178,20 +178,6 @@
           transform: scale(1.02) translate(0, 0);
         }
       }
-      .cinema-slide {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        opacity: 0;
-        transition: opacity 1.8s ease-in-out;
-        animation: cinema-pan 18s ease-in-out infinite;
-        filter: brightness(0.65) contrast(1.08);
-      }
-      .cinema-slide.active {
-        opacity: 1;
-      }
 
       .hero-reel-progress {
         transition: width 0.25s linear;
@@ -207,10 +193,7 @@
         opacity: 1;
         transform: translateY(0);
       }
-      #top[data-hero-mode="film"] .cinema-slide,
-      #top[data-hero-paused="true"] .cinema-slide { animation-play-state: paused; }
       @media (prefers-reduced-motion: reduce) {
-        .cinema-slide { animation: none; }
         .story-frame { opacity: 1; transform: none; transition: none; }
       }
 
@@ -229,47 +212,19 @@
     <!-- SINGLE-PAGE HERO SECTION WITH CUSTOMIZED MOTION BACKGROUND            -->
     <!-- ===================================================================== -->
     <div id="top" class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between">
-      <!-- Custom Motion Background: Plays your own .mp4 if uploaded (hero.mp4), -->
-      <!-- AND runs a live cinematic motion reel of your own photography         -->
+      <!-- Hero background: hero.mp4 video only -->
       <div class="absolute inset-0 w-full h-full z-0 bg-[#04151f]">
-        <img
-          src="PXL_20251226_012659829.RAW-01.COVER.webp"
-          alt="Photography by Mahmud Arifin"
-          fetchpriority="high"
-          data-caption="A moment held still · selected frame"
-          class="cinema-slide active"
-        />
-        <img
-          src="IMG_StarTrails_20251215020948.webp"
-          alt="Mahmud Arifin Hero Frame 2"
-          data-caption="Star trails · the night keeps moving"
-          class="cinema-slide"
-        />
-        <img
-          src="PXL_20250707_132048236.RAW-01.COVER.webp"
-          alt="Mahmud Arifin Hero Frame 3"
-          data-caption="A quiet frame · between moments"
-          class="cinema-slide"
-        />
-        <img
-          src="PXL_20251118_123319224.NIGHT.RAW-02.ORIGINAL (1).webp"
-          alt="Mahmud Arifin Hero Frame 4"
-          data-caption="After dark · light held in a frame"
-          class="cinema-slide"
-        />
-
-        <!-- Defer the large hero video until the page is ready; the image slideshow appears first. -->
         <video
           id="custom-hero-video"
           autoplay
           loop
           muted
           playsinline
-          preload="none"
-          poster="PXL_20251226_012659829.RAW-01.COVER.webp"
-          class="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700"
+          preload="auto"
+          class="absolute inset-0 w-full h-full object-cover"
+          style="filter: brightness(0.65) contrast(1.08);"
         >
-          <source data-src="hero.mp4" type="video/mp4" />
+          <source src="hero.mp4" type="video/mp4" />
         </video>
 
       </div>
@@ -325,7 +280,7 @@
           <div class="liquid-glass rounded-2xl bg-[#04151f]/90 backdrop-blur-xl p-6 flex flex-col gap-4 shadow-2xl">
             <a href="#top" class="mobile-nav-link text-base text-foreground hover:text-muted-foreground transition-colors py-1 border-b border-white/10">Home</a>
             <a href="#best-picks" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Best Picks</a>
-            <a href="collection/" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Collection (99)</a>
+            <a href="collection/" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Collection</a>
             <a href="#journal" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Films</a>
             <a href="#reach-us" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1">Contact</a>
           </div>
@@ -355,27 +310,23 @@
             href="collection/"
             class="liquid-glass rounded-full px-12 py-5 text-base text-foreground transition-transform hover:scale-[1.03] cursor-pointer"
           >
-            Explore 99 Frames
+            Explore the Collection
           </a>
         </div>
       </section>
 
       <div class="relative z-10 h-6"></div>
 
-      <div id="hero-reel-controls" class="absolute bottom-5 left-4 right-4 z-20 mx-auto max-w-7xl sm:left-8 sm:right-8" aria-label="Hero film and stills controls">
+      <div id="hero-reel-controls" class="absolute bottom-5 left-4 right-4 z-20 mx-auto max-w-7xl sm:left-8 sm:right-8" aria-label="Hero film controls">
         <div class="liquid-glass rounded-2xl px-4 py-3 sm:flex sm:items-center sm:justify-between sm:px-5">
           <div class="min-w-0">
-            <p id="hero-reel-kicker" class="text-[10px] uppercase tracking-[0.2em] text-white/65">Hero film · loading</p>
             <p id="hero-reel-caption" class="mt-1 truncate text-sm text-white">A visual diary by Mahmud Arifin</p>
           </div>
           <div class="mt-3 flex items-center gap-2 sm:mt-0 sm:shrink-0">
-            <button id="hero-film-mode" type="button" class="rounded-full border border-white/20 px-3 py-2 text-[11px] text-white/75 transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70">Return to film</button>
-            <button id="hero-prev" type="button" aria-label="Previous still" class="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70">←</button>
-            <button id="hero-pause" type="button" aria-label="Pause hero motion" class="min-w-16 rounded-full border border-white/20 px-3 py-2 text-[11px] text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70">Pause</button>
-            <button id="hero-next" type="button" aria-label="Next still" class="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70">→</button>
+            <button id="hero-pause" type="button" aria-label="Pause hero film" class="min-w-16 rounded-full border border-white/20 px-3 py-2 text-[11px] text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70">Pause</button>
           </div>
         </div>
-        <div class="mt-2 h-px overflow-hidden bg-white/25" role="progressbar" aria-label="Hero film or still progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="mt-2 h-px overflow-hidden bg-white/25" role="progressbar" aria-label="Hero film progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
           <div id="hero-reel-progress" class="hero-reel-progress h-full w-0 bg-white/80"></div>
         </div>
       </div>
@@ -405,7 +356,7 @@
           </span>
         </a>
         <a href="best-picks/#2025" class="best-year-tab block group relative overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[4/5] border border-white/25 bg-black/30 cursor-pointer text-left">
-          <img src="PXL_20250722_121904310.RAW-02.ORIGINAL.webp" alt="A boat with a bright red sail on a calm river, green banks beyond" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+          <img src="https://drive.google.com/thumbnail?id=1UF6pmLY7kXOsotVSaH_lUTJ53VZF7LXI&amp;sz=w800" alt="A graphic collage of a man with arms spread over strips of landscape photographs" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
           <span class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col items-start justify-end p-6">
             <span class="text-xs uppercase tracking-widest text-white/70">Best Picks</span>
             <span class="text-4xl text-foreground" style="font-family: 'Instrument Serif', serif;">2025</span>
@@ -432,15 +383,15 @@
           </h2>
         </div>
         <p class="text-muted-foreground text-sm max-w-md">
-          99 curated plates organized by subject and tone — portraits, nocturne &amp; motion, fine retouch, raw chronicles, and elsewhere.
+          Curated plates organized by subject and tone — portraits, nocturne &amp; motion, fine retouch, raw chronicles, and elsewhere.
         </p>
       </div>
-      <a href="collection/" class="group relative block overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[21/9] border border-white/10 bg-black/30" aria-label="Open the complete collection of 99 plates">
-        <img src="IMG_StarTrails_20251215020948.webp" alt="Star trails in the night sky" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+      <a href="collection/" class="group relative block overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[21/9] border border-white/10 bg-black/30" aria-label="Open the complete collection">
+        <img src="https://drive.google.com/thumbnail?id=16rnOJudiNrEd4l3p9CuybTiAZH6S2ih-&amp;sz=w1600" alt="Star trails circling over dark treetops in the night sky" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
         <span class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col items-start justify-end p-6 sm:p-10">
           <span class="text-xs uppercase tracking-widest text-white/70">Visual Archive</span>
-          <span class="text-4xl sm:text-5xl text-foreground" style="font-family: 'Instrument Serif', serif;">99 Plates</span>
-          <span class="mt-2 text-sm text-white/80">Open the complete collection ↗</span>
+          <span class="text-4xl sm:text-5xl text-foreground" style="font-family: 'Instrument Serif', serif;">Complete Collection</span>
+          <span class="mt-2 text-sm text-white/80">Open the archive ↗</span>
         </span>
       </a>
     </section>
@@ -453,7 +404,7 @@
           loading="lazy"
           class="absolute inset-0 w-full h-full object-cover opacity-35 z-0"
         />
-        <div class="relative z-10 max-w-2xl">
+        <div class="relative z-10 w-full max-w-2xl">
           <p class="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">02 / Moving Image</p>
           <h2
             class="text-4xl sm:text-6xl font-normal text-foreground leading-tight"
@@ -462,15 +413,26 @@
             Stories <em class="not-italic text-muted-foreground">in motion.</em>
           </h2>
           <p class="text-muted-foreground text-base mt-4 mb-8">
-            Handheld rhythm, ambient light, and visual diaries captured between 2025 and 2026.
+            Handheld rhythm, ambient light, and visual diaries captured between 2025 and 2026 — the latest reel, playing right here.
           </p>
+          <div class="mx-auto w-full max-w-[420px] overflow-hidden rounded-2xl border border-white/15 bg-black/60 shadow-2xl">
+            <iframe
+              src="https://www.instagram.com/reel/DeyhUIepvRx/embed/"
+              title="Latest Instagram reel by @majormoonstone"
+              loading="lazy"
+              allowfullscreen
+              allow="autoplay; encrypted-media; picture-in-picture"
+              class="block h-[700px] w-full sm:h-[740px]"
+              style="border: 0;"
+            ></iframe>
+          </div>
           <a
-            href="https://drive.google.com/file/d/1tiPD7J6yEDsEDjIloqIQQo4OZkRFRbgT/view?usp=drivesdk"
+            href="https://www.instagram.com/reel/DeyhUIepvRx/"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-block liquid-glass rounded-full px-10 py-4 text-sm text-foreground transition-transform hover:scale-[1.03]"
+            class="mt-6 inline-block liquid-glass rounded-full px-8 py-3.5 text-sm text-foreground transition-transform hover:scale-[1.03]"
           >
-            ▶ Watch Showreel (PXL_20251106_083856038.mp4) ↗
+            Watch on Instagram ↗
           </a>
         </div>
       </div>
@@ -646,157 +608,39 @@
       document.getElementById('year').textContent = new Date().getFullYear();
 
       // =========================================================================
-      // 0. HERO CINEMA SLIDESHOW LOOP & MOBILE NAVIGATION DRAWER
+      // 0. HERO FILM (video only) & MOBILE NAVIGATION DRAWER
       // =========================================================================
-      const heroSlides = Array.from(document.querySelectorAll('.cinema-slide'));
-      const heroRoot = document.getElementById('top');
       const heroVideo = document.getElementById('custom-hero-video');
-      const heroFilmModeBtn = document.getElementById('hero-film-mode');
-      const heroPrevBtn = document.getElementById('hero-prev');
-      const heroNextBtn = document.getElementById('hero-next');
       const heroPauseBtn = document.getElementById('hero-pause');
-      const heroKicker = document.getElementById('hero-reel-kicker');
-      const heroCaption = document.getElementById('hero-reel-caption');
       const heroProgress = document.getElementById('hero-reel-progress');
       const heroProgressTrack = heroProgress.parentElement;
       const heroReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const HERO_STILL_DURATION = 7000;
-      let currentHeroSlide = 0;
-      let heroMode = heroReducedMotion ? 'stills' : 'film';
       let heroPaused = heroReducedMotion;
-      let heroVideoReady = false;
-      let heroStillTimer = null;
 
-      function updateHeroProgress(value, duration = 250) {
-        heroProgress.style.transition = `width ${duration}ms linear`;
-        heroProgress.style.width = `${Math.max(0, Math.min(100, value))}%`;
-        heroProgressTrack.setAttribute('aria-valuenow', String(Math.round(value)));
+      function updateHeroPauseUI() {
+        heroPauseBtn.textContent = heroPaused ? 'Play' : 'Pause';
+        heroPauseBtn.setAttribute('aria-label', heroPaused ? 'Play hero film' : 'Pause hero film');
       }
-
-      function updateHeroReelUI() {
-        const slide = heroSlides[currentHeroSlide];
-        heroRoot.dataset.heroMode = heroMode;
-        heroRoot.dataset.heroPaused = String(heroPaused);
-        if (heroMode === 'film') {
-          heroKicker.textContent = `HERO FILM · ${heroPaused ? 'PAUSED' : heroVideoReady ? 'PLAYING' : 'LOADING'}`;
-          heroCaption.textContent = 'A visual diary by Mahmud Arifin';
-          heroFilmModeBtn.textContent = 'Browse stills';
-          heroFilmModeBtn.disabled = false;
-          heroFilmModeBtn.classList.remove('opacity-50');
-          heroPauseBtn.textContent = heroPaused ? 'Play' : 'Pause';
-          heroPauseBtn.setAttribute('aria-label', heroPaused ? 'Play hero film' : 'Pause hero film');
-          heroProgressTrack.setAttribute('aria-label', 'Hero film progress');
-          heroPrevBtn.disabled = false;
-          heroNextBtn.disabled = false;
-        } else {
-          heroKicker.textContent = `STILL ${String(currentHeroSlide + 1).padStart(2, '0')} / ${String(heroSlides.length).padStart(2, '0')} · ${heroPaused ? 'PAUSED' : 'SEQUENCE'}`;
-          heroCaption.textContent = slide.dataset.caption || slide.alt;
-          heroFilmModeBtn.textContent = heroVideoReady ? 'Return to film' : 'Play film';
-          heroFilmModeBtn.disabled = false;
-          heroFilmModeBtn.classList.remove('opacity-50');
-          heroPauseBtn.textContent = heroPaused ? 'Play' : 'Pause';
-          heroPauseBtn.setAttribute('aria-label', heroPaused ? 'Play still sequence' : 'Pause still sequence');
-          heroProgressTrack.setAttribute('aria-label', 'Still sequence progress');
-          heroPrevBtn.disabled = false;
-          heroNextBtn.disabled = false;
-        }
-        heroPrevBtn.classList.toggle('opacity-40', heroMode === 'film');
-        heroNextBtn.classList.toggle('opacity-40', heroMode === 'film');
-        heroPrevBtn.setAttribute('aria-label', heroMode === 'film' ? 'Browse previous still' : 'Previous still');
-        heroNextBtn.setAttribute('aria-label', heroMode === 'film' ? 'Browse next still' : 'Next still');
+      function playHero() {
+        if (!heroVideo || heroPaused) return;
+        heroVideo.play().catch(() => {});
       }
-
-      function setHeroStill(index) {
-        currentHeroSlide = (index + heroSlides.length) % heroSlides.length;
-        heroSlides.forEach((slide, slideIndex) => slide.classList.toggle('active', slideIndex === currentHeroSlide));
-        updateHeroReelUI();
-        updateHeroProgress(0, 0);
-        if (heroMode === 'stills' && !heroPaused) {
-          requestAnimationFrame(() => updateHeroProgress(100, HERO_STILL_DURATION));
-        }
-      }
-
-      function startHeroStillSequence() {
-        clearTimeout(heroStillTimer);
-        if (heroMode !== 'stills' || heroPaused) return;
-        updateHeroProgress(0, 0);
-        requestAnimationFrame(() => updateHeroProgress(100, HERO_STILL_DURATION));
-        heroStillTimer = window.setTimeout(() => {
-          setHeroStill(currentHeroSlide + 1);
-          startHeroStillSequence();
-        }, HERO_STILL_DURATION);
-      }
-
-      function showHeroStills(index = currentHeroSlide) {
-        heroMode = 'stills';
-        if (heroVideo) {
-          heroVideo.pause();
-          heroVideo.classList.add('opacity-0');
-        }
-        setHeroStill(index);
-        startHeroStillSequence();
-      }
-
-      function showHeroFilm() {
-        if (!heroVideo) return;
-        heroMode = 'film';
-        clearTimeout(heroStillTimer);
-        if (!heroVideoReady) {
-          heroPaused = false;
-          const source = heroVideo.querySelector('source[data-src]');
-          if (source && !source.src) {
-            source.src = source.dataset.src;
-            heroVideo.load();
-          }
-          updateHeroReelUI();
-          return;
-        }
-        heroVideo.classList.remove('opacity-0');
-        updateHeroReelUI();
-        if (heroPaused) heroVideo.pause();
-        else heroVideo.play().catch(() => {});
-      }
-
-      heroVideo?.addEventListener('loadeddata', () => {
-        heroVideoReady = true;
-        if (heroMode === 'film') showHeroFilm();
-        else updateHeroReelUI();
-      });
       heroVideo?.addEventListener('timeupdate', () => {
-        if (heroMode === 'film' && Number.isFinite(heroVideo.duration) && heroVideo.duration > 0) {
-          updateHeroProgress((heroVideo.currentTime / heroVideo.duration) * 100, 250);
+        if (Number.isFinite(heroVideo.duration) && heroVideo.duration > 0) {
+          const value = (heroVideo.currentTime / heroVideo.duration) * 100;
+          heroProgress.style.width = `${Math.max(0, Math.min(100, value))}%`;
+          heroProgressTrack.setAttribute('aria-valuenow', String(Math.round(value)));
         }
       });
-      heroVideo?.addEventListener('ended', () => {
-        if (heroMode === 'film' && !heroPaused) heroVideo.play().catch(() => {});
-      });
-      heroVideo?.addEventListener('error', () => {
-        if (!heroVideoReady && heroMode === 'film') showHeroStills(currentHeroSlide);
-      });
-
-      heroFilmModeBtn.addEventListener('click', () => {
-        if (heroMode === 'film') showHeroStills(currentHeroSlide);
-        else showHeroFilm();
-      });
-      heroPrevBtn.addEventListener('click', () => showHeroStills(currentHeroSlide - 1));
-      heroNextBtn.addEventListener('click', () => showHeroStills(currentHeroSlide + 1));
       heroPauseBtn.addEventListener('click', () => {
         heroPaused = !heroPaused;
-        if (heroMode === 'film' && heroVideoReady) {
-          if (heroPaused) heroVideo.pause();
-          else heroVideo.play().catch(() => {});
-        } else if (heroMode === 'stills') {
-          if (heroPaused) {
-            clearTimeout(heroStillTimer);
-            updateHeroProgress(0, 0);
-          } else {
-            startHeroStillSequence();
-          }
-        }
-        updateHeroReelUI();
+        if (heroPaused) heroVideo.pause();
+        else playHero();
+        updateHeroPauseUI();
       });
-      updateHeroReelUI();
-      if (heroMode === 'stills') setHeroStill(currentHeroSlide);
+      if (heroPaused) heroVideo.pause();
+      updateHeroPauseUI();
+      playHero();
 
       const mobileMenuBtn = document.getElementById('mobile-menu-btn');
       const mobileMenu = document.getElementById('mobile-menu');
