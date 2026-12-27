@@ -1,0 +1,1352 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="99 curated photographic plates by Mahmud Arifin, organized by subject and tone." />
+    <meta name="author" content="Mahmud Arifin" />
+    <meta name="theme-color" content="#003a50" />
+    <link rel="icon" type="image/png" href="/favicon-transparent.png" />
+    <title>The Complete Collection — Mahmud Arifin</title>
+
+    <!-- Social sharing previews -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mahmud Arifin — Visual Stories" />
+    <meta property="og:title" content="The Complete Collection — Mahmud Arifin" />
+    <meta property="og:description" content="99 curated photographic plates by Mahmud Arifin, organized by subject and tone." />
+    <meta property="og:image" content="https://raw.githubusercontent.com/MajorMoonstone12/mahmudarifinportfolio/main/PXL_20251226_012659829.RAW-01.COVER.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Complete Collection — Mahmud Arifin" />
+    <meta name="twitter:description" content="99 curated photographic plates by Mahmud Arifin, organized by subject and tone." />
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/MajorMoonstone12/mahmudarifinportfolio/main/PXL_20251226_012659829.RAW-01.COVER.webp" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mahmud Arifin",
+        "jobTitle": "Photographer and Videographer",
+        "description": "Explore the photography and films of Mahmud Arifin, a Dhaka-based photographer and videographer creating visual stories for audiences worldwide.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dhaka",
+          "addressCountry": "BD"
+        },
+        "image": "https://raw.githubusercontent.com/MajorMoonstone12/mahmudarifinportfolio/main/PXL_20251226_012659829.RAW-01.COVER.webp",
+        "sameAs": [
+          "https://www.instagram.com/majormoonstone/",
+          "https://wa.me/majormoonstone"
+        ],
+        "knowsAbout": ["Photography", "Videography", "Visual storytelling"]
+      }
+    </script>
+
+    <!-- Google Fonts: Instrument Serif & Inter (400, 500, 600) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              background: 'hsl(var(--background))',
+              foreground: 'hsl(var(--foreground))',
+              'muted-foreground': 'hsl(var(--muted-foreground))',
+              primary: 'hsl(var(--primary))',
+              'primary-foreground': 'hsl(var(--primary-foreground))',
+              secondary: 'hsl(var(--secondary))',
+              muted: 'hsl(var(--muted))',
+              accent: 'hsl(var(--accent))',
+              border: 'hsl(var(--border))',
+              input: 'hsl(var(--input))',
+            },
+            fontFamily: {
+              display: ['var(--font-display)'],
+              body: ['var(--font-body)'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      :root {
+        --font-display: 'Instrument Serif', serif;
+        --font-body: 'Inter', sans-serif;
+
+        --background: 201 100% 13%;
+        --foreground: 0 0% 100%;
+        --muted-foreground: 240 4% 66%;
+        --primary: 0 0% 100%;
+        --primary-foreground: 0 0% 4%;
+        --secondary: 0 0% 10%;
+        --muted: 0 0% 10%;
+        --accent: 0 0% 10%;
+        --border: 0 0% 18%;
+        --input: 0 0% 18%;
+      }
+
+      body {
+        font-family: var(--font-body);
+        background-color: hsl(var(--background));
+        color: hsl(var(--foreground));
+        margin: 0;
+        overflow-x: hidden;
+      }
+
+      /* Liquid Glass Effect */
+      .liquid-glass {
+        background: rgba(255, 255, 255, 0.01);
+        background-blend-mode: luminosity;
+        backdrop-filter: blur(4px);
+        -webkit-backdrop-filter: blur(4px);
+        border: none;
+        box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1);
+        position: relative;
+        overflow: hidden;
+      }
+      .liquid-glass::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        padding: 1.4px;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.45) 0%,
+          rgba(255, 255, 255, 0.15) 20%,
+          rgba(255, 255, 255, 0) 40%,
+          rgba(255, 255, 255, 0) 60%,
+          rgba(255, 255, 255, 0.15) 80%,
+          rgba(255, 255, 255, 0.45) 100%
+        );
+        -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        pointer-events: none;
+      }
+
+      /* Entry & Hero Animations */
+      @keyframes pixel-side-in {
+        from { opacity: 0; transform: translateX(18px); }
+        to { opacity: 1; transform: translateX(0); }
+      }
+      .pixel-side-greeting:not(.hidden) {
+        animation: pixel-side-in 0.35s ease-out both;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pixel-side-greeting:not(.hidden) { animation: none; }
+      }
+
+      @keyframes fade-rise {
+        from {
+          opacity: 0;
+          transform: translateY(24px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fade-rise {
+        animation: fade-rise 0.8s ease-out both;
+      }
+      .animate-fade-rise-delay {
+        animation: fade-rise 0.8s ease-out 0.2s both;
+      }
+      .animate-fade-rise-delay-2 {
+        animation: fade-rise 0.8s ease-out 0.4s both;
+      }
+
+      /* Custom Ken Burns Cinema Loop for Hero Slides */
+      @keyframes cinema-pan {
+        0% {
+          transform: scale(1.02) translate(0, 0);
+        }
+        50% {
+          transform: scale(1.12) translate(-1.5%, -1%);
+        }
+        100% {
+          transform: scale(1.02) translate(0, 0);
+        }
+      }
+      .cinema-slide {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0;
+        transition: opacity 1.8s ease-in-out;
+        animation: cinema-pan 18s ease-in-out infinite;
+        filter: brightness(0.65) contrast(1.08);
+      }
+      .cinema-slide.active {
+        opacity: 1;
+      }
+
+      .hero-reel-progress {
+        transition: width 0.25s linear;
+      }
+
+      .js .story-frame {
+        opacity: 0;
+        transform: translateY(18px);
+        transition: opacity 700ms ease, transform 700ms cubic-bezier(.2,.7,.2,1);
+        transition-delay: var(--story-delay, 0ms);
+      }
+      .js .story-frame.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      #top[data-hero-mode="film"] .cinema-slide,
+      #top[data-hero-paused="true"] .cinema-slide { animation-play-state: paused; }
+      @media (prefers-reduced-motion: reduce) {
+        .cinema-slide { animation: none; }
+        .story-frame { opacity: 1; transform: none; transition: none; }
+      }
+
+      /* Portfolio Archive Cards */
+      .archive-card.hidden {
+        display: none;
+      }
+      .filter-btn.active {
+        background: rgba(255, 255, 255, 0.18);
+        color: hsl(var(--foreground));
+      }
+    </style>
+      <link rel="canonical" href="https://mahmudarifin.website/collection/" />
+  </head>
+  <body class="bg-background text-foreground antialiased selection:bg-white selection:text-black">
+    <div id="top" class="relative w-full overflow-hidden bg-[#04151f]">
+      <header class="w-full relative z-20">
+        <nav class="relative z-10 flex flex-row items-center justify-between px-6 sm:px-8 py-6 max-w-7xl mx-auto">
+          <a href="../" class="text-3xl tracking-tight text-foreground" style="font-family: 'Instrument Serif', serif;">MA<span>•</span>AR</a>
+          <div class="hidden md:flex items-center gap-8">
+            <a href="../" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Home</a>
+            <a href="../best-picks/" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Best Picks</a>
+            <a href="../collection/" class="text-sm text-foreground transition-colors">Collection</a>
+            <a href="../#journal" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Films</a>
+            <a href="../#reach-us" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Contact</a>
+          </div>
+          <div class="flex items-center gap-3">
+            <button id="nav-pixel-btn" type="button" class="liquid-glass rounded-full px-4 sm:px-6 py-2.5 text-xs sm:text-sm text-foreground transition-transform hover:scale-[1.03] cursor-pointer">✦ Walk with Pixel</button>
+            <button id="mobile-menu-btn" type="button" class="md:hidden liquid-glass rounded-full w-10 h-10 flex items-center justify-center text-foreground transition-transform hover:scale-[1.03] cursor-pointer" aria-label="Toggle navigation menu" aria-expanded="false">
+              <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+              <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+            </button>
+          </div>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 max-w-7xl mx-auto">
+          <div class="liquid-glass rounded-2xl bg-[#04151f]/90 backdrop-blur-xl p-6 flex flex-col gap-4 shadow-2xl">
+            <a href="../" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Home</a>
+            <a href="../best-picks/" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Best Picks</a>
+            <a href="../collection/" class="mobile-nav-link text-base text-foreground transition-colors py-1 border-b border-white/10">Collection</a>
+            <a href="../#journal" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Films</a>
+            <a href="../#reach-us" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Contact</a>
+          </div>
+        </div>
+      </header>
+    </div>
+<section id="studio" class="max-w-7xl mx-auto px-6 sm:px-8 py-24 border-t border-white/10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-12">
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">01 / Visual Archive</p>
+          <h2
+            class="text-4xl sm:text-6xl font-normal tracking-tight text-foreground"
+            style="font-family: 'Instrument Serif', serif;"
+          >
+            The Complete <em class="not-italic text-muted-foreground">Collection.</em>
+          </h2>
+        </div>
+        <p class="text-muted-foreground text-sm max-w-md">
+          99 curated plates organized by subject and tone. Select any frame to inspect and open its master high-resolution file on Google Drive.
+        </p>
+      </div>
+
+      <!-- Liquid Glass Category Filter Bar -->
+      <div class="flex flex-wrap gap-3 mb-12" role="tablist" aria-label="Photograph categories">
+        <button class="filter-btn active liquid-glass rounded-full px-5 py-2 text-xs uppercase tracking-wider text-foreground transition-transform hover:scale-[1.03] cursor-pointer" data-filter="all" type="button">
+          All Works (99)
+        </button>
+        <button class="filter-btn liquid-glass rounded-full px-5 py-2 text-xs uppercase tracking-wider text-muted-foreground hover:text-foreground transition-transform hover:scale-[1.03] cursor-pointer" data-filter="portraits" type="button">
+          Portraits (9)
+        </button>
+        <button class="filter-btn liquid-glass rounded-full px-5 py-2 text-xs uppercase tracking-wider text-muted-foreground hover:text-foreground transition-transform hover:scale-[1.03] cursor-pointer" data-filter="night-motion" type="button">
+          Nocturne &amp; Motion (9)
+        </button>
+        <button class="filter-btn liquid-glass rounded-full px-5 py-2 text-xs uppercase tracking-wider text-muted-foreground hover:text-foreground transition-transform hover:scale-[1.03] cursor-pointer" data-filter="retouch" type="button">
+          Fine Retouch (28)
+        </button>
+        <button class="filter-btn liquid-glass rounded-full px-5 py-2 text-xs uppercase tracking-wider text-muted-foreground hover:text-foreground transition-transform hover:scale-[1.03] cursor-pointer" data-filter="raw-frames" type="button">
+          Raw Chronicles (26)
+        </button>
+        <button class="filter-btn liquid-glass rounded-full px-5 py-2 text-xs uppercase tracking-wider text-muted-foreground hover:text-foreground transition-transform hover:scale-[1.03] cursor-pointer" data-filter="elsewhere" type="button">
+          Elsewhere (27)
+        </button>
+      </div>
+
+      <!-- 99 Thumbnail Grid -->
+      <div id="archive-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+        <!-- PORTRAITS (9) -->
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="../PXL_20250819_050828741.PORTRAIT.webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="../PXL_20260730_123449051.PORTRAIT.ORIGINAL (1).webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="../PXL_20260804_100601289.PORTRAIT (1).webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="../PXL_20260807_113127829.PORTRAIT.ORIGINAL (1).webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="../PXL_20260826_100451743.PORTRAIT.ORIGINAL.webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="../PXL_20260923_094245489.PORTRAIT (1).webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="../PXL_20260923_094248973.PORTRAIT (1).webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="../PXL_20261006_104307962.PORTRAIT.webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="../PXL_20261013_111151400.PORTRAIT.ORIGINAL.webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+
+        <!-- NOCTURNE & MOTION (9) -->
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="../IMG_StarTrails_20251215020948.webp" loading="lazy" alt="Nocturne" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="../PXL_20250904_125939465.NIGHT.RAW-01.COVER.webp" loading="lazy" alt="Nocturne" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="../PXL_20251118_123319224.NIGHT.RAW-02.ORIGINAL (1).webp" loading="lazy" alt="Nocturne" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="../PXL_20260914_133027207.NIGHT.RAW-02.ORIGINAL.webp" loading="lazy" alt="Nocturne" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="../PXL_20261002_191404275.NIGHT (1).webp" loading="lazy" alt="Nocturne" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="../PXL_20260806_120708925.ACTION_PAN-02.ORIGINAL (1).webp" loading="lazy" alt="Motion" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="../PXL_20260831_123258933.ACTION_PAN-01.COVER.webp" loading="lazy" alt="Motion" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="../PXL_20260916_101949829.ACTION_PAN-01.COVER.webp" loading="lazy" alt="Motion" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="../IMG_20251207_002022_533.webp" loading="lazy" alt="Nocturne" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+
+        <!-- FINE RETOUCH (28) -->
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../1370.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025061216201478.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025070720580654.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025070814430454.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025070814503842.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025070814532448.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025070815114490.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025071804122326.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025080811315320.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025090220123497.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025090420010142.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025092623110467.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025101914422346.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025121923292344.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025121923330605.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025121923354808.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025121923484988.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025121923552922.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025122000094742.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025122418222272.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2025122419074707.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2026021103273205.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2026040804074634.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2026040805412801.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2026040805522852.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2026041014355436.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2026041014421639.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="../retouch_2026100500483316.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+
+        <!-- RAW CHRONICLES (26) -->
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250607_100151713.RAW-02.ORIGINAL (1).webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250707_132048236.RAW-01.COVER.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250722_121904310.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250808_110804943.RAW-01.COVER (1).webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250809_095845683.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250812_115053629.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250814_114902051.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250815_124311582.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250819_074826056.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250828_100441691.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250901_114553015.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250902_092756348.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250902_112645500.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250903_114632215.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250904_113731750.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250904_113807115.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250904_123750525.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250913_105926161.RAW-02.ORIGINAL (1).webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250929_080436292.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20250929_080504319.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20251013_104327923.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20251013_104340295.RAW-02.ORIGINAL (1).webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20251118_103452539.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20251226_012659829.RAW-01.COVER.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20260916_083331740.RAW-01.COVER.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="../PXL_20260916_102432299.RAW-01.COVER (1).webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+
+        <!-- ELSEWHERE (27) -->
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260921_051255206.RAW-01.COVER.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20250616_053254478.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260325_024251656 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260327_114612754.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260418_093549321 (2).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260802_114240201 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260825_124026721.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260825_124028945.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260826_093246918.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260831_113118100 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260831_114907325.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260831_123327690 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260902_125603784 (1) (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260902_125649152 (1) (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260903_105709100 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260907_124852650.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260914_115636624 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260914_120308282 (1) (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260914_120608983 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260914_120732838 (1) (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260914_120732838 (2).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260914_121539005 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260914_121602145 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260914_121707938 (1) (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20260915_194802510.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20261006_104155703 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="../PXL_20261006_104450166 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- JOURNAL / MOTION PICTURE SECTION                                      -->
+    
+    <footer class="max-w-7xl mx-auto px-6 sm:px-8 py-16 border-t border-white/10">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-foreground">
+        <p>© <span id="year">2026</span> Mahmud Arifin. Based in Dhaka · Available Worldwide.</p>
+        <div class="flex items-center gap-6">
+          <a href="../" class="hover:text-foreground transition-colors">← Home</a>
+          <a href="https://www.instagram.com/majormoonstone/" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition-colors">Instagram</a>
+          <a href="https://wa.me/majormoonstone" target="_blank" rel="noopener noreferrer" class="hover:text-foreground transition-colors">WhatsApp</a>
+          <a href="#top" class="hover:text-foreground transition-colors">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+<!-- Pixel stays docked at the screen edge; its greeting never covers the page. -->
+    <aside
+      id="pixel-greeting-modal"
+      class="fixed right-4 bottom-24 sm:bottom-6 z-40 flex items-end gap-2.5"
+      aria-label="Pixel gallery guide"
+    >
+      <div
+        id="pixel-greeting-card"
+        class="pixel-side-greeting hidden w-[min(18rem,calc(100vw-6.75rem))] rounded-2xl border border-slate-200 bg-white p-4 text-left text-slate-900 shadow-2xl"
+      >
+        <div class="flex items-start justify-between gap-3">
+          <div>
+            <span id="pixel-time-badge" class="text-[10px] font-semibold uppercase tracking-[0.18em] text-teal-700">GALLERY GUIDE</span>
+            <h3 id="pixel-greeting-title" class="mt-1 text-xl leading-tight" style="font-family: 'Instrument Serif', serif;">Hi, I’m Pixel.</h3>
+          </div>
+          <button id="dismiss-pixel-btn" type="button" aria-label="Close Pixel greeting" class="-mr-1 -mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xl text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900">×</button>
+        </div>
+        <p id="pixel-greeting-text" class="mt-2 text-xs leading-relaxed text-slate-600">Choose a route and I’ll guide you through a small part of Mahmud’s collection.</p>
+        <button id="start-walk-from-pixel" type="button" class="mt-3 w-full rounded-full bg-[#003a50] px-4 py-2.5 text-[11px] font-semibold uppercase tracking-wide text-white transition-colors hover:bg-[#07536b] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500">Explore all frames ↗</button>
+        <div class="mt-2 grid grid-cols-2 gap-2">
+          <button type="button" data-pixel-route="night-motion" class="rounded-full border border-slate-200 px-3 py-2 text-[10px] font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500">Night &amp; motion</button>
+          <button type="button" data-pixel-route="portraits" class="rounded-full border border-slate-200 px-3 py-2 text-[10px] font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500">Portraits</button>
+        </div>
+      </div>
+      <button
+        id="pixel-avatar-toggle"
+        type="button"
+        aria-label="Open Pixel’s greeting"
+        aria-controls="pixel-greeting-card"
+        aria-expanded="false"
+        class="h-[68px] w-[68px] shrink-0 overflow-hidden rounded-full border border-white/80 bg-white shadow-xl transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200"
+      >
+        <canvas id="pixel-greet-canvas" width="220" height="190" aria-hidden="true" class="block h-full w-full"></canvas>
+      </button>
+    </aside>
+
+    <!-- ===================================================================== -->
+    <!-- LIGHTBOX MODAL WITH GOOGLE DRIVE ORIGINAL QUALITY LINK                -->
+    <!-- ===================================================================== -->
+    <div
+      id="lightbox-modal"
+      class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden flex-col items-center justify-center p-6"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-caption"
+      aria-describedby="lightbox-note"
+    >
+      <button
+        id="lightbox-close"
+        type="button"
+        class="liquid-glass rounded-full w-11 h-11 flex items-center justify-center text-xl text-foreground absolute top-6 right-6 cursor-pointer"
+        aria-label="Close preview"
+      >
+        ×
+      </button>
+      <img
+        id="lightbox-img"
+        src=""
+        alt="Full preview"
+        class="max-w-[90vw] max-h-[75vh] object-contain rounded-lg shadow-2xl"
+      />
+      <div class="mt-5 flex max-w-2xl flex-col items-center gap-2 text-center">
+        <p id="lightbox-category" class="text-[10px] uppercase tracking-[0.2em] text-white/55"></p>
+        <span id="lightbox-caption" class="text-lg text-white" style="font-family: 'Instrument Serif', serif;"></span>
+        <p id="lightbox-note" class="max-w-xl text-xs leading-relaxed text-white/65"></p>
+      </div>
+      <div class="mt-4 flex flex-wrap items-center justify-center gap-6">
+        <a
+          id="lightbox-drive-link"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="liquid-glass rounded-full px-7 py-3 text-sm text-foreground transition-transform hover:scale-[1.03]"
+        >
+          View Original Quality (Google Drive) ↗
+        </a>
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE NIGHT WALK MODAL                                           -->
+    <!-- ===================================================================== -->
+    <div
+      id="walk-modal"
+      class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden flex-col items-center justify-center p-4 select-none touch-none"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div class="relative w-[min(420px,94vw)] h-[min(740px,86vh)] border-2 border-white/25 rounded-2xl overflow-hidden bg-white shadow-2xl">
+        <div class="absolute top-3 left-3 right-3 z-10 flex justify-between gap-2 pointer-events-none">
+          <button
+            id="toggle-autowalk-btn"
+            type="button"
+            class="pointer-events-auto bg-black text-white border border-white rounded-full px-3.5 py-1.5 text-xs cursor-pointer"
+          >
+            Auto-Walk: OFF
+          </button>
+          <button
+            id="close-walk-btn"
+            type="button"
+            class="pointer-events-auto bg-black text-white border border-white rounded-full px-3.5 py-1.5 text-xs cursor-pointer"
+          >
+            Exit ×
+          </button>
+        </div>
+        <canvas id="walk-canvas" width="420" height="740" class="w-full h-full block cursor-pointer"></canvas>
+        <p id="walk-guide-note" class="absolute bottom-[4.1rem] left-3 right-3 z-10 rounded-xl border border-white/20 bg-black/75 px-3 py-2 text-center text-[11px] leading-relaxed text-white shadow-lg" aria-live="polite">Pixel’s note will appear with each frame.</p>
+        <button
+          id="walk-inspect-btn"
+          type="button"
+          class="hidden absolute bottom-16 left-1/2 -translate-x-1/2 z-10 bg-black text-white border border-white rounded-full px-5 py-2 text-xs cursor-pointer shadow-lg"
+        >
+          Open Original Quality ↗
+        </button>
+      </div>
+    </div>
+
+        <script>
+      document.documentElement.classList.add('js');
+      document.getElementById('year').textContent = new Date().getFullYear();
+      const heroReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIconOpen = document.getElementById('menu-icon-open');
+      const menuIconClose = document.getElementById('menu-icon-close');
+      function closeMobileMenu() {
+        if (!mobileMenu) return;
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+      }
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        if (isOpen) { closeMobileMenu(); } else {
+          mobileMenu.classList.remove('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'true');
+          menuIconOpen.classList.add('hidden');
+          menuIconClose.classList.remove('hidden');
+        }
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => link.addEventListener('click', closeMobileMenu));
+      // =========================================================================
+      // 1. ALL 100 GOOGLE DRIVE ORIGINAL QUALITY LINKS (100% MAPPED)
+      // =========================================================================
+      const DEFAULT_GOOGLE_DRIVE_FOLDER = "https://drive.google.com/";
+
+      const MASTER_LINKS_BY_BASENAME = {
+        "retouch_2026100500483316": "https://drive.google.com/file/d/1GIluByyUfcn-2WNVdc99R_oVNe-rr4pw/view?usp=drivesdk",
+        "PXL_20261013_111151400.PORTRAIT.ORIGINAL": "https://drive.google.com/file/d/11Tp1jeTNT7aQT6XZhym2upgRVEl4hOnQ/view?usp=drivesdk",
+        "PXL_20261006_104450166 (1)": "https://drive.google.com/file/d/1l04vsSvrASfn3HOrDAme7hDT7HPgPA-z/view?usp=drivesdk",
+        "PXL_20261006_104307962.PORTRAIT": "https://drive.google.com/file/d/1et5ej6fYflTpgwcp9FPj26UkD66FVB2w/view?usp=drivesdk",
+        "PXL_20261006_104155703 (1)": "https://drive.google.com/file/d/10Rc5csXtg4Eqva2t_mZvcyJ9A0GtOAmH/view?usp=drivesdk",
+        "PXL_20261002_191404275.NIGHT (1)": "https://drive.google.com/file/d/1mwywvH2KklqCfvGmDLxWDEh6eKKiKrqp/view?usp=drivesdk",
+        "PXL_20260923_094248973.PORTRAIT (1)": "https://drive.google.com/file/d/1vHkmOyUwiHf6Gx0yhPv9SJ_bmrLePLGo/view?usp=drivesdk",
+        "PXL_20260923_094245489.PORTRAIT (1)": "https://drive.google.com/file/d/1YUSeFn_4WEJ10vs-mXh4K8fG8hpy5iIR/view?usp=drivesdk",
+        "PXL_20260921_051255206.RAW-01.COVER": "https://drive.google.com/file/d/1HW2Lyc41O7fCOfloT3622dwfciPOko-p/view?usp=drivesdk",
+        "PXL_20260916_102432299.RAW-01.COVER (1)": "https://drive.google.com/file/d/1a6-hCs78cpuXeIdBcmMOF7Es8oAaWY4t/view?usp=drivesdk",
+        "PXL_20260916_101949829.ACTION_PAN-01.COVER": "https://drive.google.com/file/d/1EYEC9qmhFhUkbLxRIlRX5Cw78Y8ep4Tx/view?usp=drivesdk",
+        "PXL_20260916_083331740.RAW-01.COVER": "https://drive.google.com/file/d/1wJYoVwxSR4uhCNgISapjxF5JSJzacQQP/view?usp=drivesdk",
+        "PXL_20260915_194802510": "https://drive.google.com/file/d/1-09RNel_VvqgVFM2_DyUjiNCd23fcLcA/view?usp=drivesdk",
+        "PXL_20260914_133027207.NIGHT.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1Q5Q54vE7ahnizZYlnbS2ivtoE2tnWlTs/view?usp=drivesdk",
+        "PXL_20260914_121707938 (1) (1)": "https://drive.google.com/file/d/17ZyPZ-suz4thvQsuGuBRdXcLTWxdslar/view?usp=drivesdk",
+        "PXL_20260914_121602145 (1)": "https://drive.google.com/file/d/15KRpUmThZJanfCar-EqCyYP8FbAQsju1/view?usp=drivesdk",
+        "PXL_20260914_121539005 (1)": "https://drive.google.com/file/d/1cwBhj50ARgOtyaMKjP3yvu7rzI24Ew3C/view?usp=drivesdk",
+        "PXL_20260914_120732838 (2)": "https://drive.google.com/file/d/1crBrYcdr_CAxPK2GjIQfdNNTVjsuhH4g/view?usp=drivesdk",
+        "PXL_20260914_120732838 (1) (1)": "https://drive.google.com/file/d/1G7t4eYJ9cytNdP73eGmtQz25p8eF246a/view?usp=drivesdk",
+        "PXL_20260914_120608983 (1)": "https://drive.google.com/file/d/1I4U1KSyzasJqhz1LA2CuuqR3rI1JTURD/view?usp=drivesdk",
+        "PXL_20260914_120308282 (1) (1)": "https://drive.google.com/file/d/1MzdGjGUKWeXGhrQlDIDsjPmM9i4V1yYd/view?usp=drivesdk",
+        "PXL_20260914_115636624 (1)": "https://drive.google.com/file/d/1ikfv-fpCSIk0eICOxwlNo6TviRgyl_T1/view?usp=drivesdk",
+        "PXL_20260907_124852650": "https://drive.google.com/file/d/1ooSI_0RktaFdW_STGxjv-kwTKHIhDbII/view?usp=drivesdk",
+        "PXL_20260903_105709100 (1)": "https://drive.google.com/file/d/1aT6_c40-FzXMvUJnAjo1aHiQyBByHmcL/view?usp=drivesdk",
+        "PXL_20260902_125649152 (1) (1)": "https://drive.google.com/file/d/1Dc58DzBgEYpMoyTg794I4QjJqyy0l2-Q/view?usp=drivesdk",
+        "PXL_20260902_125603784 (1) (1)": "https://drive.google.com/file/d/1ldHnDHNy9F0SdJdmm03Tpe5huXJC81mi/view?usp=drivesdk",
+        "PXL_20260831_123327690 (1)": "https://drive.google.com/file/d/1cieK98FDMlks_70i8XB3SqOvVm6ITWel/view?usp=drivesdk",
+        "PXL_20260831_123258933.ACTION_PAN-01.COVER": "https://drive.google.com/file/d/1sEKq1IR_kjCEs6TQgdzpdrs9yK_IKNTb/view?usp=drivesdk",
+        "PXL_20260831_114907325": "https://drive.google.com/file/d/1dokM3AqQOe3bjJtoYZ_TwQ2IhSpZSau-/view?usp=drivesdk",
+        "PXL_20260831_113118100 (1)": "https://drive.google.com/file/d/1RM6P4WJFqMyMGEn1cUkN_l-PNqjcP-fM/view?usp=drivesdk",
+        "PXL_20260826_100451743.PORTRAIT.ORIGINAL": "https://drive.google.com/file/d/1GmleJCBFRmtx7PSajjZTVM_bCimoYvqa/view?usp=drivesdk",
+        "PXL_20260826_093246918": "https://drive.google.com/file/d/1V-CK7FkI9RiEVCgvKlkdc3noph9bajO2/view?usp=drivesdk",
+        "PXL_20260825_124028945": "https://drive.google.com/file/d/1qL4RDUjZQXOE3Ufsr6R5or9UtCJTgtCe/view?usp=drivesdk",
+        "PXL_20260825_124026721": "https://drive.google.com/file/d/1-DWi6buuAlPlmhlWUOKf3z50YnFfygNo/view?usp=drivesdk",
+        "PXL_20260807_113127829.PORTRAIT.ORIGINAL (1)": "https://drive.google.com/file/d/1zDIcOD5If6GABf-B7ZrVayVezRZI6b92/view?usp=drivesdk",
+        "PXL_20260806_120708925.ACTION_PAN-02.ORIGINAL (1)": "https://drive.google.com/file/d/1OmSeYlweEw2LiTRJrl8kd3_o0IXHmqoh/view?usp=drivesdk",
+        "PXL_20260804_100601289.PORTRAIT (1)": "https://drive.google.com/file/d/170kw8zaNt-LJxIxy5EFUVAlCWvXNgSeP/view?usp=drivesdk",
+        "PXL_20260802_114240201 (1)": "https://drive.google.com/file/d/10_DuAhWP5FrulErYEa6tQZFu4pSoIC-T/view?usp=drivesdk",
+        "PXL_20260730_123449051.PORTRAIT.ORIGINAL (1)": "https://drive.google.com/file/d/1-fp9Qf5WHiABqdXYwi8rSS_Vi53VVGzk/view?usp=drivesdk",
+        "PXL_20260418_093549321 (2)": "https://drive.google.com/file/d/1p0QyraWeqk1FhVuu4YHylZ_n1Y4UxVqb/view?usp=drivesdk",
+        "retouch_2026041014421639": "https://drive.google.com/file/d/1k_XusEZjMPKJHOLEoBOBjar5YazOF1AR/view?usp=drivesdk",
+        "retouch_2026041014355436": "https://drive.google.com/file/d/1mv1d8HDDivqhSm_nXmOgP5E3cgH6sy41/view?usp=drivesdk",
+        "retouch_2026040805522852": "https://drive.google.com/file/d/172LF6cLzQIKXZV9XJDBfrQQ-c1-P3j1S/view?usp=drivesdk",
+        "retouch_2026040805412801": "https://drive.google.com/file/d/14yh3z_bFg12k2hezT-TVmesnDOZT9fyF/view?usp=drivesdk",
+        "retouch_2026040804074634": "https://drive.google.com/file/d/1jnPaorV81ZFpS3E1QRfKfWHQTIhlY5DY/view?usp=drivesdk",
+        "PXL_20260327_114612754": "https://drive.google.com/file/d/18J90GPWnKoAyCaDjusRg9UR4O9eRqtaT/view?usp=drivesdk",
+        "PXL_20260325_024251656 (1)": "https://drive.google.com/file/d/11lGnNswWQ6Tr9voIIdYfxT5hnGhX5JNC/view?usp=drivesdk",
+        "PXL_20251013_104327923.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1I6CzOQwYrtVJjxIZ1Utix-z_jOE60WVD/view?usp=drivesdk",
+        "retouch_2026021103273205": "https://drive.google.com/file/d/16Wc6-aPDNFhLlgIP7mcuI-NOTg-Ghk7f/view?usp=drivesdk",
+        "PXL_20251226_012659829.RAW-01.COVER": "https://drive.google.com/file/d/1HHHjVbaH68WQiNBDtkfQD8j8UNLtCclY/view?usp=drivesdk",
+        "retouch_2025122419074707": "https://drive.google.com/file/d/1rNETxklsdLBewfPUyKggO1yvqX8EDd7A/view?usp=drivesdk",
+        "retouch_2025122418222272": "https://drive.google.com/file/d/1p6XmEuyvjEjLxeeaGNF8pcBeE6WINs-s/view?usp=drivesdk",
+        "PXL_20250707_132048236.RAW-01.COVER": "https://drive.google.com/file/d/1wYKR7lu7YL2viqYjYv3e73t3GIGu15aD/view?usp=drivesdk",
+        "retouch_2025122000094742": "https://drive.google.com/file/d/1RNY8S122vK3cTCHH-K6-QNeSzCJR9OvY/view?usp=drivesdk",
+        "retouch_2025121923552922": "https://drive.google.com/file/d/1109xlWT44k7i-jOUKocVzY7Pa9_WEyN4/view?usp=drivesdk",
+        "retouch_2025121923484988": "https://drive.google.com/file/d/1fEYy931aGIY9qQOF9KbV9kckM-QAwktL/view?usp=drivesdk",
+        "retouch_2025121923354808": "https://drive.google.com/file/d/1oi0iiCo2EOwYkA8QItTIPQIAxZqEr5hZ/view?usp=drivesdk",
+        "retouch_2025121923330605": "https://drive.google.com/file/d/1aTajQLufBhsvDnG_0kZeG_sq4fQ8JvGf/view?usp=drivesdk",
+        "retouch_2025121923292344": "https://drive.google.com/file/d/1Ervzll-M35WyDD1AAsTyt3UgAA9Rusn1/view?usp=drivesdk",
+        "retouch_2025061216201478": "https://drive.google.com/file/d/1yPCKQDj3uOoegwRX6-aMGqXlhYBZ5AlD/view?usp=drivesdk",
+        "PXL_20250607_100151713.RAW-02.ORIGINAL (1)": "https://drive.google.com/file/d/1JqXRSLPCbsesPdvMUt_HU1YaWS4hu__S/view?usp=drivesdk",
+        "IMG_StarTrails_20251215020948": "https://drive.google.com/file/d/16rnOJudiNrEd4l3p9CuybTiAZH6S2ih-/view?usp=drivesdk",
+        "IMG_20251207_002022_533": "https://drive.google.com/file/d/1dFImiqE9xJsRIvq7HXdX13WYeH0AhEX0/view?usp=drivesdk",
+        "PXL_20251118_103452539.RAW-02.ORIGINAL": "https://drive.google.com/file/d/10jBDK5JbUggJyTBMYBQgmT-BzbWJCap6/view?usp=drivesdk",
+        "PXL_20251118_123319224.NIGHT.RAW-02.ORIGINAL (1)": "https://drive.google.com/file/d/1Sd3-C1_8B7uA58_xcbzim4W5OuDzELze/view?usp=drivesdk",
+        "PXL_20251106_083856038": "https://drive.google.com/file/d/1tiPD7J6yEDsEDjIloqIQQo4OZkRFRbgT/view?usp=drivesdk",
+        "retouch_2025101914422346": "https://drive.google.com/file/d/1heeDSMfnn3oM3mJlNeOnGebb0FY5nQRL/view?usp=drivesdk",
+        "PXL_20251013_104340295.RAW-02.ORIGINAL (1)": "https://drive.google.com/file/d/1ozG-vNa38Wwa2tTnNAmK7eY8u4-vDkzP/view?usp=drivesdk",
+        "PXL_20250929_080436292.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1DtXbt8W0Di-UMMlP87H8QddpfkAFdW8T/view?usp=drivesdk",
+        "PXL_20250929_080504319.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1PCxEvMy29rOUy44TJkDAciED8b-mZ-GO/view?usp=drivesdk",
+        "retouch_2025092623110467": "https://drive.google.com/file/d/1ik0Hww6B1X4Z9xnXum2nTyY1Am6Gg64I/view?usp=drivesdk",
+        "PXL_20250913_105926161.RAW-02.ORIGINAL (1)": "https://drive.google.com/file/d/1UF-QYmnmKqbm-_rqaL3z2QRO28N-So-2/view?usp=drivesdk",
+        "PXL_20250819_074826056.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1DDHIwGR8oiwyoN2k9JujEFT_CicHHsEU/view?usp=drivesdk",
+        "PXL_20250901_114553015.RAW-02.ORIGINAL": "https://drive.google.com/file/d/171MPh6tyChl2Y0sTdgORz5DNMTWsGAY4/view?usp=drivesdk",
+        "PXL_20250903_114632215.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1N3fnxWEkcO_g48OnrmU4O7yA5VdDpewA/view?usp=drivesdk",
+        "PXL_20250902_092756348.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1JW-OO_0jaf1haP-2CRD70Ua1VxksWZPq/view?usp=drivesdk",
+        "PXL_20250902_112645500.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1LG3NlkFMPU6kS6pA3oSIEwcaBlnxqVuQ/view?usp=drivesdk",
+        "PXL_20250904_113731750.RAW-02.ORIGINAL": "https://drive.google.com/file/d/15QcZrjTrbUfhC81Hk0bqcJVxDyF4sdqp/view?usp=drivesdk",
+        "PXL_20250904_113807115.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1afMtLxuf2GDyGkNkmEUzLuCDtNPRLuN_/view?usp=drivesdk",
+        "retouch_2025090420010142": "https://drive.google.com/file/d/10U4Hr8_wFk8xDJEFr69P5SA0Jj9PN1Ui/view?usp=drivesdk",
+        "PXL_20250904_123750525.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1mIqKFLSLPdT4SV4PNMk6c7YEScVhaQDK/view?usp=drivesdk",
+        "PXL_20250904_125939465.NIGHT.RAW-01.COVER": "https://drive.google.com/file/d/1KvO9EDHTbIs1l_CsG-X2SGJNIw0fmIO-/view?usp=drivesdk",
+        "retouch_2025090220123497": "https://drive.google.com/file/d/1GlYP9JeH3stBmAXv2MQoC5mPM6WgLmBH/view?usp=drivesdk",
+        "PXL_20250828_100441691.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1k7WddrVqajIUPFDqUU_NXaLTqUfGzyRN/view?usp=drivesdk",
+        "PXL_20250819_050828741.PORTRAIT": "https://drive.google.com/file/d/1X3lKkfIXu7IWzjOI9MkWzzqhmDux3kHf/view?usp=drivesdk",
+        "PXL_20250815_124311582.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1G_SgF5GHFY0ow14J-fYJvGkCyb660OZU/view?usp=drivesdk",
+        "PXL_20250814_114902051.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1MceRRoOo0GXzvQLeUfNb_1ZGfxs3lzsR/view?usp=drivesdk",
+        "PXL_20250812_115053629.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1rf9BZIrySaELuE5VTnjyTSnSS2lzQilF/view?usp=drivesdk",
+        "PXL_20250616_053254478": "https://drive.google.com/file/d/1UBbQcaq65XTikZbgqKFPNgn3HNDh9fOC/view?usp=drivesdk",
+        "PXL_20250809_095845683.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1l6rMHtjS_CosdJxIhFwIPgyID8xQGRGp/view?usp=drivesdk",
+        "PXL_20250808_110804943.RAW-01.COVER (1)": "https://drive.google.com/file/d/1J2dODARUinvIGxjnc_2WoocyodQ1z9q1/view?usp=drivesdk",
+        "retouch_2025080811315320": "https://drive.google.com/file/d/1DkY0KUHHeAMMuG9Wztgh94kSkLMGo88z/view?usp=drivesdk",
+        "1370": "https://drive.google.com/file/d/1ARww4NAXQN9kGs8BLOpYef-0xWv4DyUP/view?usp=drivesdk",
+        "PXL_20250722_121904310.RAW-02.ORIGINAL": "https://drive.google.com/file/d/1JC_d5RLbwBbEhzlQ_me1KspjH2H69v6-/view?usp=drivesdk",
+        "retouch_2025071804122326": "https://drive.google.com/file/d/1tOAh1M4LTZkUZbeUgabjFzbssk6Lx1F2/view?usp=drivesdk",
+        "retouch_2025070815114490": "https://drive.google.com/file/d/1cpx4WZXuBkl3mDcgCiNUu-2vTadidv6k/view?usp=drivesdk",
+        "retouch_2025070814532448": "https://drive.google.com/file/d/1-dc2uuwsGYowEGlfBOeUAC_HwC7QPNu7/view?usp=drivesdk",
+        "retouch_2025070814503842": "https://drive.google.com/file/d/1mqbOGb995rKZffG1WWY-6ZMRJytu_1Og/view?usp=drivesdk",
+        "retouch_2025070814430454": "https://drive.google.com/file/d/1Pun03Mjw2n6yhH4C_pmCFz644KW_fNfv/view?usp=drivesdk",
+        "retouch_2025070720580654": "https://drive.google.com/file/d/1eBHgnmd3zEremBw_qjhlsg1OJI7OvPGo/view?usp=drivesdk"
+      };
+
+      // =========================================================================
+      // 2. ARCHIVE OVERLAYS, FILTERING & LIGHTBOX
+      // =========================================================================
+      const CATEGORY_LABELS = {
+        "portraits": "Portraits",
+        "night-motion": "Nocturne & Motion",
+        "retouch": "Fine Retouch",
+        "raw-frames": "Raw Chronicles",
+        "elsewhere": "Elsewhere"
+      };
+
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const archiveCards = document.querySelectorAll('.archive-card');
+
+      archiveCards.forEach((card, idx) => {
+        const cat = card.dataset.category;
+        const plateNum = String(idx + 1).padStart(2, '0');
+        const cap = document.createElement('figcaption');
+        cap.className = 'absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white';
+        cap.innerHTML = `<span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">${CATEGORY_LABELS[cat]}</span><span>#${plateNum} ↗</span>`;
+        card.appendChild(cap);
+      });
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const category = btn.dataset.filter;
+          filterButtons.forEach(b => b.classList.toggle('active', b === btn));
+          archiveCards.forEach(card => {
+            const match = category === 'all' || card.dataset.category === category;
+            card.classList.toggle('hidden', !match);
+          });
+        });
+      });
+
+      const lightboxModal = document.getElementById('lightbox-modal');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const lightboxCategory = document.getElementById('lightbox-category');
+      const lightboxNote = document.getElementById('lightbox-note');
+      const lightboxDriveLink = document.getElementById('lightbox-drive-link');
+      const lightboxClose = document.getElementById('lightbox-close');
+      let lightboxReturnFocus = null;
+
+      const curatorNotes = {
+        "portraits": "Pixel’s note · Follow the expression first, then notice how the light shapes the frame.",
+        "night-motion": "Pixel’s note · Look for the lines and glows that only appear when light has time to move.",
+        "retouch": "Pixel’s note · Compare the quiet details: tone, texture, and the edges of the light.",
+        "raw-frames": "Pixel’s note · Stay with the unpolished moment and see what caught the eye.",
+        "elsewhere": "Pixel’s note · Let the small details set the mood before you name the scene."
+      };
+
+      function openLightbox(rawFileName, customTitle, category = 'elsewhere', plateNumber = null) {
+        const baseKey = rawFileName.split('/').pop().replace(/\.[^/.]+$/, '');
+        const driveUrl = MASTER_LINKS_BY_BASENAME[baseKey] || DEFAULT_GOOGLE_DRIVE_FOLDER;
+        const categoryName = CATEGORY_LABELS[category] || category || 'Featured study';
+        lightboxImg.src = encodeURI(rawFileName);
+        lightboxImg.alt = customTitle || baseKey;
+        lightboxCaption.textContent = customTitle || baseKey;
+        lightboxCategory.textContent = plateNumber ? `${categoryName} · Plate ${String(plateNumber).padStart(2, '0')}` : categoryName;
+        lightboxNote.textContent = curatorNotes[category] || 'A closer look at this selected frame.';
+        lightboxDriveLink.href = driveUrl;
+        lightboxReturnFocus = document.activeElement;
+        lightboxModal.classList.remove('hidden');
+        lightboxModal.classList.add('flex');
+        lightboxClose.focus();
+      }
+
+      function closeLightbox() {
+        lightboxModal.classList.add('hidden');
+        lightboxModal.classList.remove('flex');
+        if (lightboxReturnFocus && typeof lightboxReturnFocus.focus === 'function') lightboxReturnFocus.focus();
+      }
+
+      archiveCards.forEach((card, idx) => {
+        card.addEventListener('click', () => {
+          const src = card.querySelector('img').getAttribute('src');
+          const cat = CATEGORY_LABELS[card.dataset.category] || 'Archive';
+          openLightbox(src, `${cat} — Plate ${String(idx + 1).padStart(2, '0')}`, card.dataset.category, idx + 1);
+        });
+      });
+
+      document.querySelectorAll('.featured-trigger').forEach(item => {
+        item.addEventListener('click', () => {
+          openLightbox(item.dataset.src, item.dataset.title, item.dataset.category || 'elsewhere');
+        });
+      });
+
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) closeLightbox();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !lightboxModal.classList.contains('hidden')) closeLightbox();
+      });
+
+      const storyFrames = document.querySelectorAll('.story-frame');
+      if ('IntersectionObserver' in window && !heroReducedMotion) {
+        const storyObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-visible');
+            storyObserver.unobserve(entry.target);
+          });
+        }, { threshold: 0.18 });
+        storyFrames.forEach(frame => storyObserver.observe(frame));
+      } else {
+        storyFrames.forEach(frame => frame.classList.add('is-visible'));
+      }
+
+      // =========================================================================
+      // 3. "PIXEL" TIME-BASED GREETING (WITH SESSIONSTORAGE PERSISTENCE)
+      // =========================================================================
+      const PIXEL_GREETING_STORAGE_KEY = 'maar_pixel_side_greeting_seen';
+      const pixelGreetingCard = document.getElementById('pixel-greeting-card');
+      const pixelAvatarToggle = document.getElementById('pixel-avatar-toggle');
+      const pixelGreetCanvas = document.getElementById('pixel-greet-canvas');
+      const gCtx = pixelGreetCanvas.getContext('2d');
+      const pixelTimeBadge = document.getElementById('pixel-time-badge');
+      const pixelGreetingTitle = document.getElementById('pixel-greeting-title');
+      const pixelGreetingText = document.getElementById('pixel-greeting-text');
+      const startWalkFromPixel = document.getElementById('start-walk-from-pixel');
+      const dismissPixelBtn = document.getElementById('dismiss-pixel-btn');
+      const navPixelBtn = document.getElementById('nav-pixel-btn');
+
+      const walkModal = document.getElementById('walk-modal');
+      const closeWalkBtn = document.getElementById('close-walk-btn');
+      const toggleAutowalkBtn = document.getElementById('toggle-autowalk-btn');
+      const walkInspectBtn = document.getElementById('walk-inspect-btn');
+      const canvas = document.getElementById('walk-canvas');
+      const ctx = canvas.getContext('2d');
+
+      function hasSeenPixelGreeting() {
+        try {
+          return sessionStorage.getItem(PIXEL_GREETING_STORAGE_KEY) === 'true';
+        } catch (e) {
+          return false;
+        }
+      }
+
+      function markPixelGreetingSeen() {
+        try {
+          sessionStorage.setItem(PIXEL_GREETING_STORAGE_KEY, 'true');
+        } catch (e) {
+          // Ignore storage errors in restricted browsing modes
+        }
+      }
+
+      // Halftone dot pattern shared by Pixel in both the greeting and the walk
+      const patternCanvas = document.createElement('canvas');
+      patternCanvas.width = 6;
+      patternCanvas.height = 6;
+      const pCtx = patternCanvas.getContext('2d');
+      pCtx.fillStyle = '#fff';
+      pCtx.fillRect(0, 0, 6, 6);
+      pCtx.fillStyle = '#222';
+      pCtx.beginPath();
+      pCtx.arc(3, 3, 1.35, 0, Math.PI * 2);
+      pCtx.fill();
+      const halftonePattern = ctx.createPattern(patternCanvas, 'repeat');
+
+      function configurePixelTimeGreeting() {
+        pixelTimeBadge.textContent = 'GALLERY GUIDE';
+        pixelGreetingTitle.textContent = 'Hi, I’m Pixel.';
+        pixelGreetingText.textContent = 'Welcome! I can guide you through Mahmud’s photographs whenever you like.';
+        return 'hello!';
+      }
+
+      const greetingBubbleWord = configurePixelTimeGreeting();
+      let greetTick = 0;
+      let greetAnimId = null;
+
+      function animateGreetingPixel() {
+        gCtx.clearRect(0, 0, pixelGreetCanvas.width, pixelGreetCanvas.height);
+        greetTick += 0.08;
+
+        const bob = Math.sin(greetTick) * 3.5;
+        const waveAngle = Math.sin(greetTick * 2.2) * 0.35;
+
+        gCtx.save();
+        gCtx.fillStyle = '#000';
+        gCtx.beginPath();
+        gCtx.ellipse(95, 176, 36, 6, 0, 0, Math.PI * 2);
+        gCtx.fill();
+
+        gCtx.fillStyle = halftonePattern;
+        gCtx.strokeStyle = '#000';
+        gCtx.lineWidth = 3;
+
+        gCtx.beginPath();
+        gCtx.roundRect(68, 118 + bob, 54, 52, 18);
+        gCtx.fill();
+        gCtx.stroke();
+
+        gCtx.beginPath();
+        gCtx.roundRect(48, 128 + bob, 24, 14, 7);
+        gCtx.fill();
+        gCtx.stroke();
+
+        gCtx.save();
+        gCtx.translate(120, 130 + bob);
+        gCtx.rotate(-0.45 + waveAngle);
+        gCtx.beginPath();
+        gCtx.roundRect(0, -7, 34, 14, 7);
+        gCtx.fill();
+        gCtx.stroke();
+        gCtx.beginPath();
+        gCtx.arc(36, 0, 11, 0, Math.PI * 2);
+        gCtx.fill();
+        gCtx.stroke();
+        gCtx.restore();
+
+        gCtx.beginPath();
+        gCtx.arc(95, 76 + bob, 46, 0, Math.PI * 2);
+        gCtx.fill();
+        gCtx.stroke();
+
+        gCtx.fillStyle = '#000';
+        gCtx.save();
+        gCtx.translate(98, 76 + bob);
+        gCtx.rotate(0.08);
+        gCtx.fillRect(-16, -16, 9, 28);
+        gCtx.fillRect(6, -16, 9, 28);
+        gCtx.restore();
+
+        gCtx.fillStyle = '#fff';
+        gCtx.strokeStyle = '#000';
+        gCtx.lineWidth = 2.5;
+        gCtx.beginPath();
+        gCtx.roundRect(132, 14, 82, 34, 16);
+        gCtx.fill();
+        gCtx.stroke();
+
+        gCtx.fillStyle = '#000';
+        gCtx.font = '700 13px Inter, sans-serif';
+        gCtx.textAlign = 'center';
+        gCtx.fillText(greetingBubbleWord, 173, 35);
+        gCtx.restore();
+
+        if (!pixelGreetingCard.classList.contains('hidden') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          greetAnimId = requestAnimationFrame(animateGreetingPixel);
+        } else {
+          greetAnimId = null;
+        }
+      }
+
+      let pixelGreetingTimer = null;
+      function showPixelGreeting(autoDismiss = false) {
+        pixelGreetingCard.classList.remove('hidden');
+        pixelAvatarToggle.setAttribute('aria-expanded', 'true');
+        if (greetAnimId === null && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          animateGreetingPixel();
+        }
+        if (pixelGreetingTimer) clearTimeout(pixelGreetingTimer);
+        pixelGreetingTimer = autoDismiss ? setTimeout(hidePixelGreetingModal, 7000) : null;
+      }
+
+      function hidePixelGreetingModal() {
+        markPixelGreetingSeen();
+        pixelGreetingCard.classList.add('hidden');
+        pixelAvatarToggle.setAttribute('aria-expanded', 'false');
+        if (pixelGreetingTimer) clearTimeout(pixelGreetingTimer);
+        pixelGreetingTimer = null;
+        if (greetAnimId !== null) cancelAnimationFrame(greetAnimId);
+        greetAnimId = null;
+      }
+
+      if (!hasSeenPixelGreeting()) showPixelGreeting(true);
+
+      pixelAvatarToggle.addEventListener('click', () => {
+        if (pixelGreetingCard.classList.contains('hidden')) showPixelGreeting(false);
+        else hidePixelGreetingModal();
+      });
+      dismissPixelBtn.addEventListener('click', hidePixelGreetingModal);
+
+      // =========================================================================
+      // 4. INTERACTIVE NIGHT WALK ENGINE
+      // =========================================================================
+      const photoSources = Array.from(archiveCards).map(c => c.querySelector('img').getAttribute('src'));
+      const photoCategories = Array.from(archiveCards).map(c => c.dataset.category);
+      const imageCache = {};
+      const walkGuideNote = document.getElementById('walk-guide-note');
+      const pixelRouteButtons = document.querySelectorAll('[data-pixel-route]');
+      let walkRouteFilter = 'all';
+
+      function getWalkSources() {
+        if (walkRouteFilter === 'all') return photoSources;
+        const routePhotos = photoSources.filter((src, index) => photoCategories[index] === walkRouteFilter);
+        return routePhotos.length ? routePhotos : photoSources;
+      }
+
+      function getWalkImage(index) {
+        const routeSources = getWalkSources();
+        const safeIdx = ((index % routeSources.length) + routeSources.length) % routeSources.length;
+        const src = routeSources[safeIdx];
+        const archiveIndex = photoSources.indexOf(src);
+        const category = photoCategories[archiveIndex] || 'elsewhere';
+        if (!imageCache[src]) {
+          const img = new Image();
+          img.src = encodeURI(src);
+          imageCache[src] = img;
+        }
+        for (let next = 1; next <= 2; next++) {
+          const nextSrc = routeSources[(safeIdx + next) % routeSources.length];
+          if (!imageCache[nextSrc]) {
+            const nextImg = new Image();
+            nextImg.src = encodeURI(nextSrc);
+            imageCache[nextSrc] = nextImg;
+          }
+        }
+        return { img: imageCache[src], src, index: archiveIndex, category, sequenceIndex: safeIdx, total: routeSources.length };
+      }
+
+      let isHolding = false;
+      let autoWalk = false;
+      let holdCharge = 0;
+      let walkDist = 0;
+      let animId = null;
+
+      function drawSpeechBubble(x, y, text) {
+        ctx.save();
+        ctx.fillStyle = '#fff';
+        ctx.strokeStyle = '#000';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.ellipse(x, y, 62, 26, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.moveTo(x + 15, y + 23);
+        ctx.lineTo(x + 32, y + 40);
+        ctx.lineTo(x + 35, y + 19);
+        ctx.fillStyle = '#fff';
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = '#000';
+        ctx.font = '700 20px Inter, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(text, x, y + 1);
+        ctx.restore();
+      }
+
+      function drawCharacterOnRoad(walkingActive, lookingBack) {
+        const bounce = walkingActive ? Math.abs(Math.sin(walkDist * 0.18)) * 9 : 0;
+        const sway = walkingActive ? Math.sin(walkDist * 0.09) * 4 : 0;
+        const leftFootLift = walkingActive ? Math.max(0, Math.sin(walkDist * 0.18) * 14) : 0;
+        const rightFootLift = walkingActive ? Math.max(0, -Math.sin(walkDist * 0.18) * 14) : 0;
+
+        const cx = 195 + sway;
+        const cy = 445 - bounce;
+
+        ctx.save();
+        ctx.fillStyle = '#000';
+        ctx.beginPath();
+        ctx.ellipse(195, 535, 46, 9, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = halftonePattern;
+        ctx.strokeStyle = '#000';
+        ctx.lineWidth = 3.5;
+
+        ctx.beginPath();
+        ctx.roundRect(cx - 32, cy + 52 - leftFootLift, 24, 34, 10);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.roundRect(cx + 8, cy + 52 - rightFootLift, 24, 34, 10);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.roundRect(cx - 34, cy + 2, 68, 62, 24);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.beginPath();
+        if (lookingBack) {
+          ctx.moveTo(cx + 22, cy + 18);
+          ctx.lineTo(cx + 62, cy - 12);
+          ctx.lineTo(cx + 68, cy + 4);
+          ctx.lineTo(cx + 28, cy + 34);
+          ctx.closePath();
+        } else {
+          ctx.roundRect(cx - 58, cy + 18, 28, 16, 8);
+        }
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(cx + 62, cy + 28, 16, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.roundRect(cx + 28, cy + 20, 32, 16, 6);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(cx, cy - 36, 58, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+
+        if (lookingBack) {
+          ctx.fillStyle = '#000';
+          ctx.save();
+          ctx.translate(cx - 6, cy - 38);
+          ctx.rotate(-0.12);
+          ctx.fillRect(-20, -18, 11, 34);
+          ctx.fillRect(6, -18, 11, 34);
+          ctx.restore();
+        }
+        ctx.restore();
+      }
+
+      function renderLoop() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        const moving = isHolding || autoWalk;
+
+        if (holdCharge < 100 && walkDist === 0) {
+          walkInspectBtn.classList.add('hidden');
+          ctx.fillStyle = '#fff';
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+          ctx.fillStyle = '#000';
+          ctx.font = '600 38px Inter, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText('put your', 215, 160);
+          ctx.fillText('finger', 215, 210);
+
+          ctx.lineWidth = 5;
+          ctx.lineCap = 'round';
+          ctx.strokeStyle = '#000';
+          ctx.beginPath();
+          ctx.moveTo(228, 245);
+          ctx.lineTo(255, 342);
+          ctx.moveTo(228, 322);
+          ctx.lineTo(255, 342);
+          ctx.lineTo(272, 316);
+          ctx.stroke();
+
+          ctx.save();
+          ctx.fillStyle = halftonePattern;
+          ctx.strokeStyle = '#000';
+          ctx.lineWidth = 3.5;
+          ctx.beginPath();
+          ctx.roundRect(-20, 425, 76, 85, 24);
+          ctx.fill();
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.roundRect(42, 435, 42, 16, 8);
+          ctx.roundRect(45, 454, 46, 16, 8);
+          ctx.fill();
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.arc(48, 365, 74, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = '#000';
+          ctx.translate(62, 365);
+          ctx.rotate(0.16);
+          ctx.fillRect(-16, -26, 13, 44);
+          ctx.fillRect(14, -26, 13, 44);
+          ctx.restore();
+
+          const rx = 268, ry = 445, radius = 52;
+          const litCount = Math.ceil((holdCharge / 100) * 8);
+          for (let i = 0; i < 8; i++) {
+            const a1 = (i * Math.PI) / 4 - Math.PI / 2;
+            const a2 = a1 + Math.PI / 6.2;
+            ctx.beginPath();
+            ctx.arc(rx, ry, radius, a1, a2);
+            ctx.lineWidth = 13;
+            ctx.lineCap = 'round';
+            ctx.strokeStyle = i < litCount ? '#000' : '#d0d0d0';
+            ctx.stroke();
+          }
+
+          ctx.fillStyle = '#000';
+          ctx.font = '500 12px Inter, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText('HOLD FINGER ON RING TO WALK WITH PIXEL', 210, 680);
+
+          if (moving) {
+            holdCharge = Math.min(100, holdCharge + 2.8);
+            if (holdCharge >= 100) walkDist = 1;
+          } else if (holdCharge > 0) {
+            holdCharge = Math.max(0, holdCharge - 1.5);
+          }
+        } else {
+          ctx.fillStyle = '#000';
+          ctx.fillRect(0, 0, canvas.width, 235);
+
+          ctx.fillStyle = '#fff';
+          ctx.beginPath();
+          ctx.arc(198, 74, 23, 0, Math.PI * 2);
+          ctx.fill();
+
+          for (let s = 0; s < 40; s++) {
+            const sx = (s * 97 + 13) % canvas.width;
+            const sy = (s * 47 + 7) % 190;
+            const twinkle = Math.sin(walkDist * 0.05 + s) > 0.3 ? 2.5 : 1.5;
+            ctx.fillRect(sx, sy, twinkle, twinkle);
+          }
+
+          ctx.fillStyle = '#fff';
+          ctx.beginPath();
+          ctx.moveTo(0, 212);
+          ctx.quadraticCurveTo(210, 182, 420, 212);
+          ctx.lineTo(420, 740);
+          ctx.lineTo(0, 740);
+          ctx.fill();
+
+          ctx.strokeStyle = '#000';
+          ctx.lineWidth = 3.5;
+          ctx.beginPath();
+          ctx.moveTo(0, 212);
+          ctx.quadraticCurveTo(210, 182, 420, 212);
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.moveTo(164, 196);
+          ctx.lineTo(10, 740);
+          ctx.moveTo(172, 196);
+          ctx.lineTo(28, 740);
+          ctx.moveTo(240, 196);
+          ctx.lineTo(395, 740);
+          ctx.moveTo(248, 196);
+          ctx.lineTo(412, 740);
+          ctx.stroke();
+
+          ctx.lineWidth = 2.5;
+          for (let g = 0; g < 8; g++) {
+            const prog = ((walkDist * 0.008 + g / 8) % 1);
+            const gy = 210 + prog * prog * 490;
+            const leftGx = 140 - prog * 125;
+            const rightGx = 275 + prog * 125;
+            const scale = 0.5 + prog * 0.9;
+
+            ctx.beginPath();
+            ctx.moveTo(leftGx, gy);
+            ctx.lineTo(leftGx - 4 * scale, gy - 7 * scale);
+            ctx.moveTo(leftGx + 4 * scale, gy);
+            ctx.lineTo(leftGx + 4 * scale, gy - 8 * scale);
+            ctx.moveTo(rightGx, gy);
+            ctx.lineTo(rightGx - 3 * scale, gy - 7 * scale);
+            ctx.moveTo(rightGx + 4 * scale, gy);
+            ctx.lineTo(rightGx + 5 * scale, gy - 8 * scale);
+            ctx.stroke();
+          }
+
+          const cycleLength = 190;
+          const photoIdx = Math.floor(walkDist / cycleLength);
+          const stepProg = (walkDist % cycleLength) / cycleLength;
+          const currentItem = getWalkImage(photoIdx);
+          if (walkGuideNote.dataset.currentPhoto !== String(currentItem.index)) {
+            walkGuideNote.dataset.currentPhoto = String(currentItem.index);
+            walkGuideNote.textContent = `${CATEGORY_LABELS[currentItem.category]} · ${curatorNotes[currentItem.category] || 'Take a closer look at this frame.'}`;
+          }
+
+          const pScale = 0.25 + Math.pow(stepProg, 1.35) * 1.15;
+          const frameW = 145 * pScale;
+          const frameH = 175 * pScale;
+          const frameX = 246 + stepProg * 58 - frameW * 0.3;
+          const frameY = 175 + Math.pow(stepProg, 1.3) * 185 - frameH * 0.6;
+
+          ctx.save();
+          ctx.fillStyle = '#000';
+          ctx.fillRect(frameX + 6 * pScale, frameY + 6 * pScale, frameW, frameH);
+          ctx.fillStyle = '#fff';
+          ctx.strokeStyle = '#000';
+          ctx.lineWidth = 3;
+          ctx.fillRect(frameX, frameY, frameW, frameH);
+          ctx.strokeRect(frameX, frameY, frameW, frameH);
+
+          if (currentItem.img.complete && currentItem.img.naturalWidth > 0) {
+            ctx.drawImage(
+              currentItem.img,
+              frameX + 6 * pScale,
+              frameY + 6 * pScale,
+              frameW - 12 * pScale,
+              frameH - 26 * pScale
+            );
+          }
+
+          ctx.fillStyle = '#000';
+          ctx.font = `700 ${Math.max(9, Math.round(11 * pScale))}px Inter, sans-serif`;
+          ctx.textAlign = 'center';
+          ctx.fillText(`PLATE #${currentItem.index + 1}`, frameX + frameW / 2, frameY + frameH - 7 * pScale);
+          ctx.restore();
+
+          const isInspectZone = stepProg > 0.62 && stepProg < 0.92;
+          drawCharacterOnRoad(moving, isInspectZone);
+
+          if (isInspectZone) {
+            const msg = (currentItem.index + 1) % 5 === 0 ? 'I love u :3' : 'want?';
+            drawSpeechBubble(118, 325, msg);
+            walkInspectBtn.classList.remove('hidden');
+            walkInspectBtn.onclick = () => openLightbox(currentItem.src, `Plate ${currentItem.index + 1}`, currentItem.category, currentItem.index + 1);
+          } else {
+            walkInspectBtn.classList.add('hidden');
+          }
+
+          ctx.fillStyle = 'rgba(255,255,255,0.92)';
+          ctx.fillRect(0, 695, canvas.width, 45);
+          ctx.fillStyle = '#000';
+          ctx.font = '600 12px Inter, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText(
+            moving
+              ? `PIXEL GUIDE · ${currentItem.sequenceIndex + 1} OF ${currentItem.total}`
+              : 'HOLD FINGER ON SCREEN TO WALK WITH PIXEL',
+            210,
+            722
+          );
+
+          if (moving) {
+            walkDist += isInspectZone ? 1.05 : 2.1;
+          }
+        }
+
+        if (!walkModal.classList.contains('hidden')) {
+          animId = requestAnimationFrame(renderLoop);
+        }
+      }
+
+      function launchPixelWalk(route = 'all') {
+        closeMobileMenu();
+        hidePixelGreetingModal();
+        walkRouteFilter = route;
+        holdCharge = 0;
+        walkDist = 0;
+        autoWalk = false;
+        toggleAutowalkBtn.textContent = 'Auto-Walk: OFF';
+        walkGuideNote.dataset.currentPhoto = '';
+        walkGuideNote.textContent = route === 'all'
+          ? 'Pixel will share a note when each frame comes into view.'
+          : `Pixel’s ${CATEGORY_LABELS[route] || 'curated'} route is ready. Hold to begin.`;
+        walkModal.classList.remove('hidden');
+        walkModal.classList.add('flex');
+        getWalkImage(0);
+        cancelAnimationFrame(animId);
+        renderLoop();
+      }
+
+      startWalkFromPixel.addEventListener('click', () => launchPixelWalk('all'));
+      navPixelBtn.addEventListener('click', () => launchPixelWalk('all'));
+      pixelRouteButtons.forEach(button => {
+        button.addEventListener('click', () => launchPixelWalk(button.dataset.pixelRoute));
+      });
+
+      closeWalkBtn.addEventListener('click', () => {
+        walkModal.classList.add('hidden');
+        walkModal.classList.remove('flex');
+        isHolding = false;
+        autoWalk = false;
+        toggleAutowalkBtn.textContent = 'Auto-Walk: OFF';
+        cancelAnimationFrame(animId);
+      });
+
+      toggleAutowalkBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        autoWalk = !autoWalk;
+        if (autoWalk && holdCharge < 100) holdCharge = 100;
+        if (autoWalk && walkDist === 0) walkDist = 1;
+        toggleAutowalkBtn.textContent = autoWalk ? 'Auto-Walk: ON' : 'Auto-Walk: OFF';
+      });
+
+      canvas.addEventListener('pointerdown', (e) => {
+        e.preventDefault();
+        isHolding = true;
+      });
+      window.addEventListener('pointerup', () => { isHolding = false; });
+      window.addEventListener('pointercancel', () => { isHolding = false; });
+        </script>
+  </body>
+</html>

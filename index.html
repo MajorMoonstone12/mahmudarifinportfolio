@@ -224,8 +224,7 @@
       }
     </style>
   </head>
-
-  <body class="bg-background text-foreground antialiased selection:bg-white selection:text-black">
+<body class="bg-background text-foreground antialiased selection:bg-white selection:text-black">
     <!-- ===================================================================== -->
     <!-- SINGLE-PAGE HERO SECTION WITH CUSTOMIZED MOTION BACKGROUND            -->
     <!-- ===================================================================== -->
@@ -289,8 +288,7 @@
           <div class="hidden md:flex items-center gap-8">
             <a href="#top" class="text-sm text-foreground transition-colors">Home</a>
             <a href="#best-picks" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Best Picks</a>
-            <a href="#about" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Philosophy</a>
-            <a href="#studio" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Collection</a>
+            <a href="collection/" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Collection</a>
             <a href="#journal" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Films</a>
             <a href="#reach-us" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Contact</a>
           </div>
@@ -327,8 +325,7 @@
           <div class="liquid-glass rounded-2xl bg-[#04151f]/90 backdrop-blur-xl p-6 flex flex-col gap-4 shadow-2xl">
             <a href="#top" class="mobile-nav-link text-base text-foreground hover:text-muted-foreground transition-colors py-1 border-b border-white/10">Home</a>
             <a href="#best-picks" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Best Picks</a>
-            <a href="#about" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Philosophy</a>
-            <a href="#studio" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Collection (99)</a>
+            <a href="collection/" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Collection (99)</a>
             <a href="#journal" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Films</a>
             <a href="#reach-us" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1">Contact</a>
           </div>
@@ -355,7 +352,7 @@
 
         <div class="flex flex-wrap items-center justify-center gap-4 mt-12 animate-fade-rise-delay-2">
           <a
-            href="#studio"
+            href="collection/"
             class="liquid-glass rounded-full px-12 py-5 text-base text-foreground transition-transform hover:scale-[1.03] cursor-pointer"
           >
             Explore 99 Frames
@@ -398,23 +395,23 @@
       </div>
 
       <!-- Year collection folders -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12" role="tablist" aria-label="Best picks by year">
-        <button type="button" role="tab" aria-selected="false" data-best-year="2024" class="best-year-tab group relative overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[4/5] border border-white/10 bg-black/30 cursor-pointer text-left">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 " aria-label="Best picks by year">
+        <a href="best-picks/#2024" class="best-year-tab block group relative overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[4/5] border border-white/10 bg-black/30 cursor-pointer text-left">
           <img src="https://drive.google.com/thumbnail?id=1IYOzAT5NmzVlvaNN9tbhvhTOA4xu_3sX&amp;sz=w800" alt="Two silhouetted figures with a bicycle against a purple and orange sunset" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
           <span class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col items-start justify-end p-6">
             <span class="text-xs uppercase tracking-widest text-white/70">Best Picks</span>
             <span class="text-4xl text-foreground" style="font-family: 'Instrument Serif', serif;">2024</span>
-            <span class="mt-1 text-xs text-white/80">24 frames · Open below ↓</span>
+            <span class="mt-1 text-xs text-white/80">24 frames · Open collection ↗</span>
           </span>
-        </button>
-        <button type="button" role="tab" aria-selected="true" data-best-year="2025" class="best-year-tab group relative overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[4/5] border border-white/25 bg-black/30 cursor-pointer text-left">
+        </a>
+        <a href="best-picks/#2025" class="best-year-tab block group relative overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[4/5] border border-white/25 bg-black/30 cursor-pointer text-left">
           <img src="PXL_20250722_121904310.RAW-02.ORIGINAL.webp" alt="A boat with a bright red sail on a calm river, green banks beyond" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
           <span class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col items-start justify-end p-6">
             <span class="text-xs uppercase tracking-widest text-white/70">Best Picks</span>
             <span class="text-4xl text-foreground" style="font-family: 'Instrument Serif', serif;">2025</span>
-            <span class="mt-1 text-xs text-white/80">25 frames · Open below ↓</span>
+            <span class="mt-1 text-xs text-white/80">25 frames · Open collection ↗</span>
           </span>
-        </button>
+        </a>
         <div class="relative overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[4/5] border border-white/10 bg-black/30 opacity-60" aria-disabled="true">
           <div class="absolute inset-0 flex flex-col items-start justify-end p-6 bg-gradient-to-t from-black/70 via-transparent to-transparent">
             <p class="text-xs uppercase tracking-widest text-muted-foreground">Best Picks</p>
@@ -424,472 +421,31 @@
         </div>
       </div>
 
-      <!-- Best of 2024 grid -->
-      <div id="best-grid-2024" class="hidden grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Duo" data-best-title="The Duo" data-best-note="Pixel’s note · Two friends, one bicycle, and the sky doing all the talking." data-best-drive="https://drive.google.com/file/d/1IYOzAT5NmzVlvaNN9tbhvhTOA4xu_3sX/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1IYOzAT5NmzVlvaNN9tbhvhTOA4xu_3sX&amp;sz=w800" data-best-seq="1" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1IYOzAT5NmzVlvaNN9tbhvhTOA4xu_3sX&amp;sz=w800" width="800" height="450" loading="lazy" decoding="async" alt="Two silhouetted figures with a bicycle against a purple and orange sunset" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Duo</span><span>#01 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Quiet Passenger" data-best-title="The Quiet Passenger" data-best-note="Pixel’s note · He has seen this light a thousand times. It still stops him." data-best-drive="https://drive.google.com/file/d/1nVpXxKYOtUDO9DE4jAXlJK5-vVoYzGoU/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1nVpXxKYOtUDO9DE4jAXlJK5-vVoYzGoU&amp;sz=w800" data-best-seq="2" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1nVpXxKYOtUDO9DE4jAXlJK5-vVoYzGoU&amp;sz=w800" width="800" height="450" loading="lazy" decoding="async" alt="An elderly passenger silhouetted beside a bright train window, light streaming in" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Quiet Passenger</span><span>#02 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Morning Ridge" data-best-title="Morning Ridge" data-best-note="Pixel’s note · First light, and he was already out there waiting for it." data-best-drive="https://drive.google.com/file/d/10h9pvKmU46q5tWPLh69Jr6FpLlY49nsq/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=10h9pvKmU46q5tWPLh69Jr6FpLlY49nsq&amp;sz=w800" data-best-seq="3" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=10h9pvKmU46q5tWPLh69Jr6FpLlY49nsq&amp;sz=w800" width="800" height="571" loading="lazy" decoding="async" alt="A lone figure standing on a field ridge at sunrise beside banana palms" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Morning Ridge</span><span>#03 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Under the Same Stars" data-best-title="Under the Same Stars" data-best-note="Pixel’s note · Small under all that sky. That is the honest size of us." data-best-drive="https://drive.google.com/file/d/1yReqDCZPcSpc2KVHGDNfMrIg78Iarj9b/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1yReqDCZPcSpc2KVHGDNfMrIg78Iarj9b&amp;sz=w800" data-best-seq="4" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1yReqDCZPcSpc2KVHGDNfMrIg78Iarj9b&amp;sz=w800" width="800" height="469" loading="lazy" decoding="async" alt="A human silhouette beneath a teal night sky scattered with stars" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Under the Same Stars</span><span>#04 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Grass Against the Fire" data-best-title="Grass Against the Fire" data-best-note="Pixel’s note · The grass got front-row seats to the fire." data-best-drive="https://drive.google.com/file/d/1FUj8DPBxmm54O_DE3obKmh_iGrpfPEio/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1FUj8DPBxmm54O_DE3obKmh_iGrpfPEio&amp;sz=w800" data-best-seq="5" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1FUj8DPBxmm54O_DE3obKmh_iGrpfPEio&amp;sz=w800" width="800" height="977" loading="lazy" decoding="async" alt="Tall green grass blades silhouetted against a pink and orange sunset sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Grass Against the Fire</span><span>#05 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Rain x Train" data-best-title="Rain x Train" data-best-note="Pixel’s note · Rain outside, motion inside. He stood right between them." data-best-drive="https://drive.google.com/file/d/129PFPJ4dUx-2m1bFaDGK3GTUJXq3eGLb/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=129PFPJ4dUx-2m1bFaDGK3GTUJXq3eGLb&amp;sz=w800" data-best-seq="6" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=129PFPJ4dUx-2m1bFaDGK3GTUJXq3eGLb&amp;sz=w800" width="800" height="600" loading="lazy" decoding="async" alt="Black and white frame of a man at an open train door, rain streaking past" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Rain x Train</span><span>#06 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Sky, Burning" data-best-title="The Sky, Burning" data-best-note="Pixel’s note · Some evenings the sky does not set. It burns down." data-best-drive="https://drive.google.com/file/d/1qq3IfAxa2MAIKuOtNPOsT_v7EH-pXJ3o/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1qq3IfAxa2MAIKuOtNPOsT_v7EH-pXJ3o&amp;sz=w800" data-best-seq="7" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1qq3IfAxa2MAIKuOtNPOsT_v7EH-pXJ3o&amp;sz=w800" width="800" height="600" loading="lazy" decoding="async" alt="A fiery red and orange sunset breaking over a dark horizon and water" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Sky, Burning</span><span>#07 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Tower Keeps Watch" data-best-title="The Tower Keeps Watch" data-best-note="Pixel’s note · Blue above, green dome below. The tower keeps the hours." data-best-drive="https://drive.google.com/file/d/1thefngNFe_QTs90axvUdkzOyYplJu0hk/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1thefngNFe_QTs90axvUdkzOyYplJu0hk&amp;sz=w800" data-best-seq="8" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1thefngNFe_QTs90axvUdkzOyYplJu0hk&amp;sz=w800" width="800" height="600" loading="lazy" decoding="async" alt="A mosque minaret with a green dome against a bright blue sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Tower Keeps Watch</span><span>#08 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Two and a Bicycle" data-best-title="Two and a Bicycle" data-best-note="Pixel’s note · The ride home always takes the long way at this hour." data-best-drive="https://drive.google.com/file/d/1SyYUvBeP5v7KGIinQApZZl9ojUj9Uvus/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1SyYUvBeP5v7KGIinQApZZl9ojUj9Uvus&amp;sz=w800" data-best-seq="9" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1SyYUvBeP5v7KGIinQApZZl9ojUj9Uvus&amp;sz=w800" width="800" height="450" loading="lazy" decoding="async" alt="Two silhouetted figures with a bicycle under a purple dusk sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Two and a Bicycle</span><span>#09 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Pond at Night" data-best-title="The Pond at Night" data-best-note="Pixel’s note · The pond borrowed every light and gave them back doubled." data-best-drive="https://drive.google.com/file/d/1Ojw9Yvn3mlDbnDIgY3pCEMOpB6M-_0kp/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1Ojw9Yvn3mlDbnDIgY3pCEMOpB6M-_0kp&amp;sz=w800" data-best-seq="10" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1Ojw9Yvn3mlDbnDIgY3pCEMOpB6M-_0kp&amp;sz=w800" width="800" height="600" loading="lazy" decoding="async" alt="A lit walkway over a still pond at night, trees reflected in the water" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Pond at Night</span><span>#10 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Old Tree" data-best-title="The Old Tree" data-best-note="Pixel’s note · Older than everyone in this archive. Still reaching." data-best-drive="https://drive.google.com/file/d/1bUXGqGutQCh8hFXTgb-otKmPeeUtnl8p/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1bUXGqGutQCh8hFXTgb-otKmPeeUtnl8p&amp;sz=w800" data-best-seq="11" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1bUXGqGutQCh8hFXTgb-otKmPeeUtnl8p&amp;sz=w800" width="800" height="1067" loading="lazy" decoding="async" alt="A great old tree with sprawling branches against a pale sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Old Tree</span><span>#11 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open One Palm Against the Fire" data-best-title="One Palm Against the Fire" data-best-note="Pixel’s note · One palm, standing in front of the whole fire." data-best-drive="https://drive.google.com/file/d/1UaEHdQ7cXYP-BDkddmcGwMpRiWgDttY_/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1UaEHdQ7cXYP-BDkddmcGwMpRiWgDttY_&amp;sz=w800" data-best-seq="12" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1UaEHdQ7cXYP-BDkddmcGwMpRiWgDttY_&amp;sz=w800" width="800" height="369" loading="lazy" decoding="async" alt="A lone palm tree silhouetted against golden sunset clouds" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">One Palm Against the Fire</span><span>#12 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open To the Unknown" data-best-title="To the Unknown" data-best-note="Pixel’s note · Every train window is a door you have not opened yet." data-best-drive="https://drive.google.com/file/d/1CEWEwq3_fLitvx7j_75xFn-eeF-DEKUA/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1CEWEwq3_fLitvx7j_75xFn-eeF-DEKUA&amp;sz=w800" data-best-seq="13" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1CEWEwq3_fLitvx7j_75xFn-eeF-DEKUA&amp;sz=w800" width="800" height="600" loading="lazy" decoding="async" alt="A passenger in red seated inside a dim train carriage beside a bright window" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">To the Unknown</span><span>#13 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Field After Rain" data-best-title="Field After Rain" data-best-note="Pixel’s note · The rain left, but it left the sky polished." data-best-drive="https://drive.google.com/file/d/19xIHf38o2Z_v5ecCUTcCXmiCPkio5OZ6/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=19xIHf38o2Z_v5ecCUTcCXmiCPkio5OZ6&amp;sz=w800" data-best-seq="14" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=19xIHf38o2Z_v5ecCUTcCXmiCPkio5OZ6&amp;sz=w800" width="800" height="534" loading="lazy" decoding="async" alt="A green field with a small puddle under a dramatic cloudy evening sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Field After Rain</span><span>#14 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Palms From Below" data-best-title="Palms From Below" data-best-note="Pixel’s note · Lie back. The palms are drawing on the sky again." data-best-drive="https://drive.google.com/file/d/1tSsDAwDaQwhofHNdCrv67fy57ueLIBfJ/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1tSsDAwDaQwhofHNdCrv67fy57ueLIBfJ&amp;sz=w800" data-best-seq="15" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1tSsDAwDaQwhofHNdCrv67fy57ueLIBfJ&amp;sz=w800" width="800" height="1067" loading="lazy" decoding="async" alt="Palm fronds silhouetted against a deep teal sky, seen from below" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Palms From Below</span><span>#15 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The House at Night" data-best-title="The House at Night" data-best-note="Pixel’s note · Every lit window is somebody’s whole evening." data-best-drive="https://drive.google.com/file/d/1XeGBcCqGpN7Q0d_TqCLURbH-bw8N1Ncy/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1XeGBcCqGpN7Q0d_TqCLURbH-bw8N1Ncy&amp;sz=w800" data-best-seq="16" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1XeGBcCqGpN7Q0d_TqCLURbH-bw8N1Ncy&amp;sz=w800" width="800" height="533" loading="lazy" decoding="async" alt="A house with warm lit windows under a dark blue night sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The House at Night</span><span>#16 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Green, Gold, Gone" data-best-title="Green, Gold, Gone" data-best-note="Pixel’s note · Green below, gold above, gone in ten minutes." data-best-drive="https://drive.google.com/file/d/12L9AGeuBGckHEhYu5cRbTVjYu4eHoIN9/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=12L9AGeuBGckHEhYu5cRbTVjYu4eHoIN9&amp;sz=w800" data-best-seq="17" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=12L9AGeuBGckHEhYu5cRbTVjYu4eHoIN9&amp;sz=w800" width="800" height="600" loading="lazy" decoding="async" alt="Green paddy fields under a soft orange and blue sunset sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Green, Gold, Gone</span><span>#17 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Standing Alone" data-best-title="Standing Alone" data-best-note="Pixel’s note · Standing alone, holding up everyone else’s light." data-best-drive="https://drive.google.com/file/d/1vyRbVqwpep8Zo3TraswSmYtaqolJSEX2/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1vyRbVqwpep8Zo3TraswSmYtaqolJSEX2&amp;sz=w800" data-best-seq="18" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1vyRbVqwpep8Zo3TraswSmYtaqolJSEX2&amp;sz=w800" width="800" height="1067" loading="lazy" decoding="async" alt="An electricity pylon silhouetted against a deep blue sky crossed by wires" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Standing Alone</span><span>#18 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Green Night" data-best-title="Green Night" data-best-note="Pixel’s note · The trees turned green, the house stayed gold." data-best-drive="https://drive.google.com/file/d/1vjWnCcv7DMPfTC8RmY8iC534S_e37ciP/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1vjWnCcv7DMPfTC8RmY8iC534S_e37ciP&amp;sz=w800" data-best-seq="19" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1vjWnCcv7DMPfTC8RmY8iC534S_e37ciP&amp;sz=w800" width="800" height="600" loading="lazy" decoding="async" alt="A small house glowing warm under green-lit trees at night" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Green Night</span><span>#19 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Purple Hour" data-best-title="Purple Hour" data-best-note="Pixel’s note · The purple hour is shorter than the golden one. Catch it fast." data-best-drive="https://drive.google.com/file/d/1CeedyU-K2tOv93BS1GXNZDX4QnUbHyb9/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1CeedyU-K2tOv93BS1GXNZDX4QnUbHyb9&amp;sz=w800" data-best-seq="20" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1CeedyU-K2tOv93BS1GXNZDX4QnUbHyb9&amp;sz=w800" width="800" height="600" loading="lazy" decoding="async" alt="Sun rays fanning through a purple and red dusk sky over rooftops" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Purple Hour</span><span>#20 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Fern Wall" data-best-title="The Fern Wall" data-best-note="Pixel’s note · A whole wall, built by ferns, lit by morning." data-best-drive="https://drive.google.com/file/d/1USMNg8m8bXmsv_c3_GSLtXW0jAG80gZm/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1USMNg8m8bXmsv_c3_GSLtXW0jAG80gZm&amp;sz=w800" data-best-seq="21" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1USMNg8m8bXmsv_c3_GSLtXW0jAG80gZm&amp;sz=w800" width="800" height="1067" loading="lazy" decoding="async" alt="Sunlit green ferns covering a tree trunk in bright daylight" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Fern Wall</span><span>#21 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Tower and the Train" data-best-title="The Tower and the Train" data-best-note="Pixel’s note · Two kinds of journeys, one frame." data-best-drive="https://drive.google.com/file/d/11BFXgLF5rWk_IerOWiwgMk6EHuSLD5xr/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=11BFXgLF5rWk_IerOWiwgMk6EHuSLD5xr&amp;sz=w800" data-best-seq="22" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=11BFXgLF5rWk_IerOWiwgMk6EHuSLD5xr&amp;sz=w800" width="800" height="1067" loading="lazy" decoding="async" alt="A train roof and lattice tower against a pale blue sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Tower and the Train</span><span>#22 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Last Blue" data-best-title="Last Blue" data-best-note="Pixel’s note · The last blue before the night takes over." data-best-drive="https://drive.google.com/file/d/1exxIkggjVitoLuXUS9mVfMpFEO3tjqGl/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1exxIkggjVitoLuXUS9mVfMpFEO3tjqGl&amp;sz=w800" data-best-seq="23" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1exxIkggjVitoLuXUS9mVfMpFEO3tjqGl&amp;sz=w800" width="800" height="369" loading="lazy" decoding="async" alt="A palm tree silhouette against the last blue of dusk over dark rooftops" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Last Blue</span><span>#23 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Night, Signed" data-best-title="Night, Signed" data-best-note="Pixel’s note · The year ends the way it began — looking up." data-best-drive="https://drive.google.com/file/d/1udro64PNijQgeuIfvggKez7o42gNKfmv/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1udro64PNijQgeuIfvggKez7o42gNKfmv&amp;sz=w800" data-best-seq="24" data-best-year="2024">
-          <img src="https://drive.google.com/thumbnail?id=1udro64PNijQgeuIfvggKez7o42gNKfmv&amp;sz=w800" width="800" height="800" loading="lazy" decoding="async" alt="A dark starry night sky over tree silhouettes with a faint signature" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Night, Signed</span><span>#24 ↗</span></figcaption>
-        </figure>
-      </div>
-
-      <!-- Best of 2025 grid -->
-      <div id="best-grid-2025" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Red Sail" data-best-title="The Red Sail" data-best-note="Pixel’s note · The whole river is quiet, and then — red. Start here." data-best-drive="https://drive.google.com/file/d/1wAY7q3zezWTfPC5jcKBfpuSUKvZftuqK/view?usp=drivesdk" data-best-src="PXL_20250722_121904310.RAW-02.ORIGINAL.webp" data-best-year="2025" data-best-seq="1">
-          <img src="PXL_20250722_121904310.RAW-02.ORIGINAL.webp" width="800" height="833" loading="lazy" decoding="async" alt="A boat with a bright red sail on a calm river, green banks beyond" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Red Sail</span><span>#01 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The River Above" data-best-title="The River Above" data-best-note="Pixel’s note · Another river, this one overhead. Stay a while." data-best-drive="https://drive.google.com/file/d/1ZH3AQ4LvSpzcPZRy30ce8-LWlT5b7MNq/view?usp=drivesdk" data-best-src="PXL_20251118_123319224.NIGHT.RAW-02.ORIGINAL (1).webp" data-best-year="2025" data-best-seq="2">
-          <img src="PXL_20251118_123319224.NIGHT.RAW-02.ORIGINAL (1).webp" width="800" height="1064" loading="lazy" decoding="async" alt="The Milky Way arching over palm trees and dark treetops" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The River Above</span><span>#02 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Alone in the Green Hour" data-best-title="Alone in the Green Hour" data-best-note="Pixel’s note · One person, a whole field, and the light doing the rest." data-best-drive="https://drive.google.com/file/d/1c1QwtPUltSyQDNIOMXB60Lh0mJ5vnFBY/view?usp=drivesdk" data-best-src="retouch_2025090220123497.webp" data-best-year="2025" data-best-seq="3">
-          <img src="retouch_2025090220123497.webp" width="800" height="999" loading="lazy" decoding="async" alt="A lone figure standing in a vast green field under a golden sunset sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Alone in the Green Hour</span><span>#03 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Jasmine After Dark" data-best-title="Jasmine After Dark" data-best-note="Pixel’s note · Small white stars, closer to the ground." data-best-drive="https://drive.google.com/file/d/16iVphoi0-E2Bu8RY1YPqsGEZTJJnO-5Y/view?usp=drivesdk" data-best-src="PXL_20250808_110804943.RAW-01.COVER (1).webp" data-best-year="2025" data-best-seq="4">
-          <img src="PXL_20250808_110804943.RAW-01.COVER (1).webp" width="800" height="1062" loading="lazy" decoding="async" alt="Two white jasmine flowers among dark green leaves" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Jasmine After Dark</span><span>#04 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Where Light Gets In" data-best-title="Where Light Gets In" data-best-note="Pixel’s note · The forest, letting the morning in slowly." data-best-drive="https://drive.google.com/file/d/1kPr7ZBmMeoPhMpXpWGBClRnVKKi87Zy5/view?usp=drivesdk" data-best-src="retouch_2025101914422346.webp" data-best-year="2025" data-best-seq="5">
-          <img src="retouch_2025101914422346.webp" width="800" height="450" loading="lazy" decoding="async" alt="Sunbeams cutting through tall trees in a green forest" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Where Light Gets In</span><span>#05 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Window Seat" data-best-title="The Window Seat" data-best-note="Pixel’s note · The best seat is always the one facing the green." data-best-drive="https://drive.google.com/file/d/1FD3JvNaRB9O_Znrhiv367n_eO0OxphMN/view?usp=drivesdk" data-best-src="retouch_2025080811315320.webp" data-best-year="2025" data-best-seq="6">
-          <img src="retouch_2025080811315320.webp" width="800" height="460" loading="lazy" decoding="async" alt="A passenger reclining by a train window as green countryside rushes past" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Window Seat</span><span>#06 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Palms at Last Light" data-best-title="Palms at Last Light" data-best-note="Pixel’s note · The day leaving in its loudest colours." data-best-drive="https://drive.google.com/file/d/1GxhXKLGxngFdS14Y_b3us5dNYWV1ZHcR/view?usp=drivesdk" data-best-src="PXL_20250815_124311582.RAW-02.ORIGINAL.webp" data-best-year="2025" data-best-seq="7">
-          <img src="PXL_20250815_124311582.RAW-02.ORIGINAL.webp" width="800" height="451" loading="lazy" decoding="async" alt="Palm trees silhouetted against a pink and orange sunset sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Palms at Last Light</span><span>#07 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Small Sun" data-best-title="Small Sun" data-best-note="Pixel’s note · A small sun that stayed in the garden." data-best-drive="https://drive.google.com/file/d/1bv6bxZc6PC5svk8kk2ZNG5zTNEcznxQz/view?usp=drivesdk" data-best-src="PXL_20251013_104340295.RAW-02.ORIGINAL (1).webp" data-best-year="2025" data-best-seq="8">
-          <img src="PXL_20251013_104340295.RAW-02.ORIGINAL (1).webp" width="800" height="1064" loading="lazy" decoding="async" alt="A single yellow flower in sharp focus among green leaves" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Small Sun</span><span>#08 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open One Tree, Holding the Horizon" data-best-title="One Tree, Holding the Horizon" data-best-note="Pixel’s note · One tree, no colour, nothing to hide behind." data-best-drive="https://drive.google.com/file/d/1u-sZAxvvR9DBCk1ILGZx9EEBVJB6JblM/view?usp=drivesdk" data-best-src="PXL_20250707_132048236.RAW-01.COVER.webp" data-best-year="2025" data-best-seq="9">
-          <img src="PXL_20250707_132048236.RAW-01.COVER.webp" width="800" height="449" loading="lazy" decoding="async" alt="Black and white silhouette of a lone tree on a ridge under a cloudy sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">One Tree, Holding the Horizon</span><span>#09 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Between Shelves" data-best-title="Between Shelves" data-best-note="Pixel’s note · Quiet rooms have their own kind of light." data-best-drive="https://drive.google.com/file/d/1XGpBIqsT02K5ynHLujfOYk3aH8Un3bud/view?usp=drivesdk" data-best-src="retouch_2025121923292344.webp" data-best-year="2025" data-best-seq="10">
-          <img src="retouch_2025121923292344.webp" width="800" height="801" loading="lazy" decoding="async" alt="A young man reading while standing between tall library bookshelves" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Between Shelves</span><span>#10 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open A Cloud Over Green" data-best-title="A Cloud Over Green" data-best-note="Pixel’s note · Green below, gold above. The field is showing off." data-best-drive="https://drive.google.com/file/d/1AIJrNZt2otPchOmFLdHNXKJfcaHjHnBD/view?usp=drivesdk" data-best-src="PXL_20250904_113807115.RAW-02.ORIGINAL.webp" data-best-year="2025" data-best-seq="11">
-          <img src="PXL_20250904_113807115.RAW-02.ORIGINAL.webp" width="800" height="800" loading="lazy" decoding="async" alt="Golden cloud over a green paddy field under a deep blue sky, branches overhead" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">A Cloud Over Green</span><span>#11 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Rain of Stars" data-best-title="Rain of Stars" data-best-note="Pixel’s note · The sky was moving the whole time. This is what patience looks like." data-best-drive="https://drive.google.com/file/d/1TsDOZXgmbexh4bsfXOOxZX0c1iAgAMCM/view?usp=drivesdk" data-best-src="IMG_20251207_002022_533.webp" data-best-year="2025" data-best-seq="12">
-          <img src="IMG_20251207_002022_533.webp" width="800" height="800" loading="lazy" decoding="async" alt="Star trails streaking over dark treetops against a deep teal night sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Rain of Stars</span><span>#12 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Landing" data-best-title="Landing" data-best-note="Pixel’s note · Caught half a second before arrival." data-best-drive="https://drive.google.com/file/d/1yeSZxvQjsSEPf2u6JLd3wCMSTKYbX9nM/view?usp=drivesdk" data-best-src="retouch_2025092623110467.webp" data-best-year="2025" data-best-seq="13">
-          <img src="retouch_2025092623110467.webp" width="800" height="800" loading="lazy" decoding="async" alt="A pigeon with wings spread landing on a weathered concrete ledge" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Landing</span><span>#13 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Pond Keeps the Sunset" data-best-title="The Pond Keeps the Sunset" data-best-note="Pixel’s note · The sky left, the pond kept the colours." data-best-drive="https://drive.google.com/file/d/1rIKFDciDyo46V5Aq5uEhWdpQ9e2fCr7_/view?usp=drivesdk" data-best-src="retouch_2025122419074707.webp" data-best-year="2025" data-best-seq="14">
-          <img src="retouch_2025122419074707.webp" width="800" height="450" loading="lazy" decoding="async" alt="Sunset colours reflected in a pond beside green fields and trees" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Pond Keeps the Sunset</span><span>#14 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Fallen, Still White" data-best-title="Fallen, Still White" data-best-note="Pixel’s note · It fell, and the light found it anyway." data-best-drive="https://drive.google.com/file/d/116sqllfd-kFr3hyrdJxhfOQk5wIowvww/view?usp=drivesdk" data-best-src="retouch_2025061216201478.webp" data-best-year="2025" data-best-seq="15">
-          <img src="retouch_2025061216201478.webp" width="800" height="493" loading="lazy" decoding="async" alt="A fallen white flower resting on earth beneath sunlit green leaves" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Fallen, Still White</span><span>#15 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open After the Lesson" data-best-title="After the Lesson" data-best-note="Pixel’s note · Everyone left. The light stayed for one more lesson." data-best-drive="https://drive.google.com/file/d/1Ip_0Xpby77UJCvMDiTt3F8OjCIu7d_vc/view?usp=drivesdk" data-best-src="retouch_2025121923330605.webp" data-best-year="2025" data-best-seq="16">
-          <img src="retouch_2025121923330605.webp" width="800" height="462" loading="lazy" decoding="async" alt="A student sitting alone at classroom desks in warm window light" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">After the Lesson</span><span>#16 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Sky, Framed by Leaves" data-best-title="The Sky, Framed by Leaves" data-best-note="Pixel’s note · Look up first. The leaves already built the frame." data-best-drive="https://drive.google.com/file/d/1NeNwhSLdGB8t4ETRPfKqjQxflx_j071m/view?usp=drivesdk" data-best-src="PXL_20250607_100151713.RAW-02.ORIGINAL (1).webp" data-best-year="2025" data-best-seq="17">
-          <img src="PXL_20250607_100151713.RAW-02.ORIGINAL (1).webp" width="800" height="1064" loading="lazy" decoding="async" alt="Looking up through tree canopy and a bare branch into a bright blue sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Sky, Framed by Leaves</span><span>#17 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Lights Across the Water" data-best-title="Lights Across the Water" data-best-note="Pixel’s note · The city, far enough away to be gentle." data-best-drive="https://drive.google.com/file/d/1VAw2haCSrlwZLYJzJEHvjqlq_bkk24xj/view?usp=drivesdk" data-best-src="retouch_2025070814532448.webp" data-best-year="2025" data-best-seq="18">
-          <img src="retouch_2025070814532448.webp" width="800" height="450" loading="lazy" decoding="async" alt="Distant city lights and a lit tower reflected on dark water at night" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Lights Across the Water</span><span>#18 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Village Road" data-best-title="The Village Road" data-best-note="Pixel’s note · Every village road is a tunnel of green at noon." data-best-drive="https://drive.google.com/file/d/1JYT8e9-afM4vOVNNzUgiExBCbCLm9Hy-/view?usp=drivesdk" data-best-src="retouch_2025121923354808.webp" data-best-year="2025" data-best-seq="19">
-          <img src="retouch_2025121923354808.webp" width="800" height="1065" loading="lazy" decoding="async" alt="A shaded village road winding through dense green trees" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Village Road</span><span>#19 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Two Skies" data-best-title="Two Skies" data-best-note="Pixel’s note · Two skies in one frame — the seam is part of the story." data-best-drive="https://drive.google.com/file/d/165rklJpdxlBvMYdbzNOctQXOwwF5KVOJ/view?usp=drivesdk" data-best-src="retouch_2025090420010142.webp" data-best-year="2025" data-best-seq="20">
-          <img src="retouch_2025090420010142.webp" width="800" height="601" loading="lazy" decoding="async" alt="A golden cloud against deep blue sky, split by a diagonal edit and power lines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Two Skies</span><span>#20 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Still Water, Twice the Trees" data-best-title="Still Water, Twice the Trees" data-best-note="Pixel’s note · The pond kept a second copy of the trees." data-best-drive="https://drive.google.com/file/d/14nRsUfFcCtKXQbfGJwFAkDf58GR5_lVq/view?usp=drivesdk" data-best-src="PXL_20251118_103452539.RAW-02.ORIGINAL.webp" data-best-year="2025" data-best-seq="21">
-          <img src="PXL_20251118_103452539.RAW-02.ORIGINAL.webp" width="800" height="602" loading="lazy" decoding="async" alt="Trees reflected in a still pond at the edge of a field" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Still Water, Twice the Trees</span><span>#21 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Two Friends, One Room" data-best-title="Two Friends, One Room" data-best-note="Pixel’s note · Not posed. Just the room, as it was." data-best-drive="https://drive.google.com/file/d/1RLV9dTJSEI8JhA7Gisel0cgLfIYLFdJn/view?usp=drivesdk" data-best-src="retouch_2025121923484988.webp" data-best-year="2025" data-best-seq="22">
-          <img src="retouch_2025121923484988.webp" width="800" height="1062" loading="lazy" decoding="async" alt="Two young men sitting and talking in a dim, grainy room" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Two Friends, One Room</span><span>#22 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Dusk Over the Field" data-best-title="Dusk Over the Field" data-best-note="Pixel’s note · The field turning blue, one figure still in it." data-best-drive="https://drive.google.com/file/d/1SdgnfciN11K_QT92KlFWUVw7mO8fsV8k/view?usp=drivesdk" data-best-src="retouch_2025122418222272.webp" data-best-year="2025" data-best-seq="23">
-          <img src="retouch_2025122418222272.webp" width="800" height="450" loading="lazy" decoding="async" alt="A lone figure and a small banana tree in a teal dusk field" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Dusk Over the Field</span><span>#23 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Birds, Leaving Quietly" data-best-title="Birds, Leaving Quietly" data-best-note="Pixel’s note · Almost empty. That is the point." data-best-drive="https://drive.google.com/file/d/1qPdxBWuvVtiYrBiprNGxjB88cwEyB8GS/view?usp=drivesdk" data-best-src="PXL_20251226_012659829.RAW-01.COVER.webp" data-best-year="2025" data-best-seq="24">
-          <img src="PXL_20251226_012659829.RAW-01.COVER.webp" width="800" height="450" loading="lazy" decoding="async" alt="Small birds scattered across a pale sky above a dark tree silhouette, black and white" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Birds, Leaving Quietly</span><span>#24 ↗</span></figcaption>
-        </figure>
-        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Year, Cut Out" data-best-title="The Year, Cut Out" data-best-note="Pixel’s note · The year, cut out and pasted back together." data-best-drive="https://drive.google.com/file/d/1UF6pmLY7kXOsotVSaH_lUTJ53VZF7LXI/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1UF6pmLY7kXOsotVSaH_lUTJ53VZF7LXI&amp;sz=w800" data-best-year="2025" data-best-seq="25">
-          <img src="https://drive.google.com/thumbnail?id=1UF6pmLY7kXOsotVSaH_lUTJ53VZF7LXI&amp;sz=w800" width="800" height="450" loading="lazy" decoding="async" alt="A graphic collage of a man with arms spread over strips of landscape photographs" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Year, Cut Out</span><span>#25 ↗</span></figcaption>
-        </figure>
-      </div>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- PERSONAL PROFILE                                                     -->
-    <!-- ===================================================================== -->
-
-    <!-- ===================================================================== -->
-    <!-- ABOUT / QUIET HOURS SECTION (FEATURED FRAMES)                         -->
-    <!-- ===================================================================== -->
-    <section id="about" class="max-w-7xl mx-auto px-6 sm:px-8 py-28 border-t border-white/10">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end mb-16">
-        <div class="lg:col-span-7">
-          <p class="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">01 / Visual Philosophy</p>
-          <h2
-            class="text-4xl sm:text-6xl font-normal tracking-tight text-foreground leading-[1.05]"
-            style="font-family: 'Instrument Serif', serif;"
-          >
-            Frames held <em class="not-italic text-muted-foreground">against time.</em>
-          </h2>
-        </div>
-        <div class="lg:col-span-5">
-          <p class="text-muted-foreground text-base leading-relaxed">
-            Curated by Mahmud Arifin in Dhaka. Every photograph in this archive is an anchor for the atmosphere that lingers long after the light has shifted.
-          </p>
-        </div>
-      </div>
-
-      <!-- Three visual beats: look up, notice the light, then look out. -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <figure
-          class="story-frame group relative overflow-hidden rounded-2xl aspect-[4/5] bg-black/30 cursor-pointer featured-trigger"
-          style="--story-delay: 0ms"
-          data-src="IMG_StarTrails_20251215020948.webp"
-          data-title="Celestial Rotation — Night Exposure"
-          data-category="night-motion"
-        >
-          <img
-            src="IMG_StarTrails_20251215020948.webp"
-            alt="Star trails in the night sky"
-            loading="lazy"
-            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-          />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end justify-between p-6">
-            <div>
-              <p class="text-xs uppercase tracking-widest text-muted-foreground">Study 01</p>
-              <p class="text-2xl text-foreground" style="font-family: 'Instrument Serif', serif;">Celestial Rotation</p>
-              <p class="mt-1 max-w-xs text-xs leading-relaxed text-white/75">Look up. A long exposure lets the night draw its own map.</p>
-            </div>
-            <span class="liquid-glass rounded-full px-4 py-1.5 text-xs">Original ↗</span>
-          </figcaption>
-        </figure>
-
-        <figure
-          class="story-frame group relative overflow-hidden rounded-2xl aspect-[4/5] bg-black/30 cursor-pointer featured-trigger"
-          style="--story-delay: 120ms"
-          data-src="PXL_20260914_121539005 (1).webp"
-          data-title="Quiet Hours — Afternoon Light"
-          data-category="elsewhere"
-        >
-          <img
-            src="PXL_20260914_121539005 (1).webp"
-            alt="Afternoon light study"
-            loading="lazy"
-            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-          />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end justify-between p-6">
-            <div>
-              <p class="text-xs uppercase tracking-widest text-muted-foreground">Study 02</p>
-              <p class="text-2xl text-foreground" style="font-family: 'Instrument Serif', serif;">Unscripted Light</p>
-              <p class="mt-1 max-w-xs text-xs leading-relaxed text-white/75">Stay a while. Notice the warmth in an ordinary moment.</p>
-            </div>
-            <span class="liquid-glass rounded-full px-4 py-1.5 text-xs">Original ↗</span>
-          </figcaption>
-        </figure>
-
-        <figure
-          class="story-frame group relative overflow-hidden rounded-2xl aspect-[4/5] bg-black/30 cursor-pointer featured-trigger"
-          style="--story-delay: 240ms"
-          data-src="PXL_20261006_104155703 (1).webp"
-          data-title="Distant Horizon — Field Study"
-          data-category="elsewhere"
-        >
-          <img
-            src="PXL_20261006_104155703 (1).webp"
-            alt="Horizon field study"
-            loading="lazy"
-            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-          />
-          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end justify-between p-6">
-            <div>
-              <p class="text-xs uppercase tracking-widest text-muted-foreground">Study 03</p>
-              <p class="text-2xl text-foreground" style="font-family: 'Instrument Serif', serif;">Still Horizon</p>
-              <p class="mt-1 max-w-xs text-xs leading-relaxed text-white/75">Look far. Leave a little room at the edge.</p>
-            </div>
-            <span class="liquid-glass rounded-full px-4 py-1.5 text-xs">Original ↗</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-
-    <!-- ===================================================================== -->
-    <!-- FEATURED / BEST PICKS BY YEAR                                         -->
-    <!-- ===================================================================== -->
-
-    <!-- ===================================================================== -->
-    <!-- STUDIO / FULL 99-IMAGE VISUAL ARCHIVE                                 -->
-    <!-- ===================================================================== -->
     <section id="studio" class="max-w-7xl mx-auto px-6 sm:px-8 py-24 border-t border-white/10">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-12">
         <div>
-          <p class="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">02 / Visual Archive</p>
-          <h2
-            class="text-4xl sm:text-6xl font-normal tracking-tight text-foreground"
-            style="font-family: 'Instrument Serif', serif;"
-          >
+          <p class="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">01 / Visual Archive</p>
+          <h2 class="text-4xl sm:text-6xl font-normal tracking-tight text-foreground" style="font-family: 'Instrument Serif', serif;">
             The Complete <em class="not-italic text-muted-foreground">Collection.</em>
           </h2>
         </div>
         <p class="text-muted-foreground text-sm max-w-md">
-          99 curated plates organized by subject and tone. Select any frame to inspect and open its master high-resolution file on Google Drive.
+          99 curated plates organized by subject and tone — portraits, nocturne &amp; motion, fine retouch, raw chronicles, and elsewhere.
         </p>
       </div>
-
-      <!-- Liquid Glass Category Filter Bar -->
-      <div class="flex flex-wrap gap-3 mb-12" role="tablist" aria-label="Photograph categories">
-        <button class="filter-btn active liquid-glass rounded-full px-5 py-2 text-xs uppercase tracking-wider text-foreground transition-transform hover:scale-[1.03] cursor-pointer" data-filter="all" type="button">
-          All Works (99)
-        </button>
-        <button class="filter-btn liquid-glass rounded-full px-5 py-2 text-xs uppercase tracking-wider text-muted-foreground hover:text-foreground transition-transform hover:scale-[1.03] cursor-pointer" data-filter="portraits" type="button">
-          Portraits (9)
-        </button>
-        <button class="filter-btn liquid-glass rounded-full px-5 py-2 text-xs uppercase tracking-wider text-muted-foreground hover:text-foreground transition-transform hover:scale-[1.03] cursor-pointer" data-filter="night-motion" type="button">
-          Nocturne &amp; Motion (9)
-        </button>
-        <button class="filter-btn liquid-glass rounded-full px-5 py-2 text-xs uppercase tracking-wider text-muted-foreground hover:text-foreground transition-transform hover:scale-[1.03] cursor-pointer" data-filter="retouch" type="button">
-          Fine Retouch (28)
-        </button>
-        <button class="filter-btn liquid-glass rounded-full px-5 py-2 text-xs uppercase tracking-wider text-muted-foreground hover:text-foreground transition-transform hover:scale-[1.03] cursor-pointer" data-filter="raw-frames" type="button">
-          Raw Chronicles (26)
-        </button>
-        <button class="filter-btn liquid-glass rounded-full px-5 py-2 text-xs uppercase tracking-wider text-muted-foreground hover:text-foreground transition-transform hover:scale-[1.03] cursor-pointer" data-filter="elsewhere" type="button">
-          Elsewhere (27)
-        </button>
-      </div>
-
-      <!-- 99 Thumbnail Grid -->
-      <div id="archive-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-        <!-- PORTRAITS (9) -->
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="PXL_20250819_050828741.PORTRAIT.webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="PXL_20260730_123449051.PORTRAIT.ORIGINAL (1).webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="PXL_20260804_100601289.PORTRAIT (1).webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="PXL_20260807_113127829.PORTRAIT.ORIGINAL (1).webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="PXL_20260826_100451743.PORTRAIT.ORIGINAL.webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="PXL_20260923_094245489.PORTRAIT (1).webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="PXL_20260923_094248973.PORTRAIT (1).webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="PXL_20261006_104307962.PORTRAIT.webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="portraits"><img src="PXL_20261013_111151400.PORTRAIT.ORIGINAL.webp" loading="lazy" alt="Portrait" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-
-        <!-- NOCTURNE & MOTION (9) -->
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="IMG_StarTrails_20251215020948.webp" loading="lazy" alt="Nocturne" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="PXL_20250904_125939465.NIGHT.RAW-01.COVER.webp" loading="lazy" alt="Nocturne" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="PXL_20251118_123319224.NIGHT.RAW-02.ORIGINAL (1).webp" loading="lazy" alt="Nocturne" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="PXL_20260914_133027207.NIGHT.RAW-02.ORIGINAL.webp" loading="lazy" alt="Nocturne" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="PXL_20261002_191404275.NIGHT (1).webp" loading="lazy" alt="Nocturne" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="PXL_20260806_120708925.ACTION_PAN-02.ORIGINAL (1).webp" loading="lazy" alt="Motion" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="PXL_20260831_123258933.ACTION_PAN-01.COVER.webp" loading="lazy" alt="Motion" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="PXL_20260916_101949829.ACTION_PAN-01.COVER.webp" loading="lazy" alt="Motion" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="night-motion"><img src="IMG_20251207_002022_533.webp" loading="lazy" alt="Nocturne" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-
-        <!-- FINE RETOUCH (28) -->
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="1370.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025061216201478.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025070720580654.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025070814430454.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025070814503842.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025070814532448.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025070815114490.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025071804122326.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025080811315320.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025090220123497.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025090420010142.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025092623110467.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025101914422346.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025121923292344.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025121923330605.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025121923354808.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025121923484988.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025121923552922.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025122000094742.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025122418222272.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2025122419074707.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2026021103273205.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2026040804074634.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2026040805412801.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2026040805522852.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2026041014355436.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2026041014421639.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="retouch"><img src="retouch_2026100500483316.webp" loading="lazy" alt="Retouch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-
-        <!-- RAW CHRONICLES (26) -->
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250607_100151713.RAW-02.ORIGINAL (1).webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250707_132048236.RAW-01.COVER.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250722_121904310.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250808_110804943.RAW-01.COVER (1).webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250809_095845683.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250812_115053629.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250814_114902051.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250815_124311582.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250819_074826056.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250828_100441691.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250901_114553015.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250902_092756348.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250902_112645500.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250903_114632215.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250904_113731750.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250904_113807115.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250904_123750525.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250913_105926161.RAW-02.ORIGINAL (1).webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250929_080436292.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20250929_080504319.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20251013_104327923.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20251013_104340295.RAW-02.ORIGINAL (1).webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20251118_103452539.RAW-02.ORIGINAL.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20251226_012659829.RAW-01.COVER.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20260916_083331740.RAW-01.COVER.webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="raw-frames"><img src="PXL_20260916_102432299.RAW-01.COVER (1).webp" loading="lazy" alt="Raw" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-
-        <!-- ELSEWHERE (27) -->
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260921_051255206.RAW-01.COVER.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20250616_053254478.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260325_024251656 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260327_114612754.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260418_093549321 (2).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260802_114240201 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260825_124026721.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260825_124028945.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260826_093246918.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260831_113118100 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260831_114907325.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260831_123327690 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260902_125603784 (1) (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260902_125649152 (1) (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260903_105709100 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260907_124852650.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260914_115636624 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260914_120308282 (1) (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260914_120608983 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260914_120732838 (1) (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260914_120732838 (2).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260914_121539005 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260914_121602145 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260914_121707938 (1) (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20260915_194802510.webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20261006_104155703 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-        <figure class="archive-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" data-category="elsewhere"><img src="PXL_20261006_104450166 (1).webp" loading="lazy" alt="Elsewhere" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" /></figure>
-      </div>
+      <a href="collection/" class="group relative block overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[21/9] border border-white/10 bg-black/30" aria-label="Open the complete collection of 99 plates">
+        <img src="IMG_StarTrails_20251215020948.webp" alt="Star trails in the night sky" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+        <span class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col items-start justify-end p-6 sm:p-10">
+          <span class="text-xs uppercase tracking-widest text-white/70">Visual Archive</span>
+          <span class="text-4xl sm:text-5xl text-foreground" style="font-family: 'Instrument Serif', serif;">99 Plates</span>
+          <span class="mt-2 text-sm text-white/80">Open the complete collection ↗</span>
+        </span>
+      </a>
     </section>
 
-    <!-- ===================================================================== -->
-    <!-- JOURNAL / MOTION PICTURE SECTION                                      -->
-    <!-- ===================================================================== -->
-    <section id="journal" class="max-w-7xl mx-auto px-6 sm:px-8 py-24 border-t border-white/10">
+<section id="journal" class="max-w-7xl mx-auto px-6 sm:px-8 py-24 border-t border-white/10">
       <div class="relative rounded-3xl overflow-hidden border border-white/15 bg-black/40 p-10 sm:p-20 flex flex-col items-center text-center">
         <img
           src="PXL_20250707_132048236.RAW-01.COVER.webp"
@@ -898,7 +454,7 @@
           class="absolute inset-0 w-full h-full object-cover opacity-35 z-0"
         />
         <div class="relative z-10 max-w-2xl">
-          <p class="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">03 / Moving Image</p>
+          <p class="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">02 / Moving Image</p>
           <h2
             class="text-4xl sm:text-6xl font-normal text-foreground leading-tight"
             style="font-family: 'Instrument Serif', serif;"
@@ -922,10 +478,9 @@
 
     <!-- ===================================================================== -->
     <!-- REACH US / FOOTER                                                     -->
-    <!-- ===================================================================== -->
     <footer id="reach-us" class="max-w-7xl mx-auto px-6 sm:px-8 py-24 border-t border-white/10">
       <div class="text-center mb-12">
-        <p class="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">04 / Contact · About Me</p>
+        <p class="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4">03 / Contact · About Me</p>
         <h2 class="text-5xl sm:text-7xl font-normal text-foreground tracking-tight" style="font-family: 'Instrument Serif', serif;">
           Have a story <em class="not-italic text-muted-foreground">worth keeping?</em>
         </h2>
@@ -1658,8 +1213,9 @@
       // =========================================================================
       // 4. INTERACTIVE NIGHT WALK ENGINE
       // =========================================================================
-      const photoSources = Array.from(archiveCards).map(c => c.querySelector('img').getAttribute('src'));
-      const photoCategories = Array.from(archiveCards).map(c => c.dataset.category);
+      const FALLBACK_WALK_FRAMES = [["PXL_20250819_050828741.PORTRAIT.webp", "portraits"], ["PXL_20260730_123449051.PORTRAIT.ORIGINAL (1).webp", "portraits"], ["PXL_20260804_100601289.PORTRAIT (1).webp", "portraits"], ["PXL_20260807_113127829.PORTRAIT.ORIGINAL (1).webp", "portraits"], ["PXL_20260826_100451743.PORTRAIT.ORIGINAL.webp", "portraits"], ["PXL_20260923_094245489.PORTRAIT (1).webp", "portraits"], ["PXL_20260923_094248973.PORTRAIT (1).webp", "portraits"], ["PXL_20261006_104307962.PORTRAIT.webp", "portraits"], ["PXL_20261013_111151400.PORTRAIT.ORIGINAL.webp", "portraits"], ["IMG_StarTrails_20251215020948.webp", "night-motion"], ["PXL_20250904_125939465.NIGHT.RAW-01.COVER.webp", "night-motion"], ["PXL_20251118_123319224.NIGHT.RAW-02.ORIGINAL (1).webp", "night-motion"], ["PXL_20260914_133027207.NIGHT.RAW-02.ORIGINAL.webp", "night-motion"], ["PXL_20261002_191404275.NIGHT (1).webp", "night-motion"], ["PXL_20260806_120708925.ACTION_PAN-02.ORIGINAL (1).webp", "night-motion"], ["PXL_20260831_123258933.ACTION_PAN-01.COVER.webp", "night-motion"], ["PXL_20260916_101949829.ACTION_PAN-01.COVER.webp", "night-motion"], ["IMG_20251207_002022_533.webp", "night-motion"], ["1370.webp", "retouch"], ["retouch_2025061216201478.webp", "retouch"], ["retouch_2025070720580654.webp", "retouch"], ["retouch_2025070814430454.webp", "retouch"], ["retouch_2025070814503842.webp", "retouch"], ["retouch_2025070814532448.webp", "retouch"], ["retouch_2025070815114490.webp", "retouch"], ["retouch_2025071804122326.webp", "retouch"], ["retouch_2025080811315320.webp", "retouch"], ["retouch_2025090220123497.webp", "retouch"], ["retouch_2025090420010142.webp", "retouch"], ["retouch_2025092623110467.webp", "retouch"], ["retouch_2025101914422346.webp", "retouch"], ["retouch_2025121923292344.webp", "retouch"], ["retouch_2025121923330605.webp", "retouch"], ["retouch_2025121923354808.webp", "retouch"], ["retouch_2025121923484988.webp", "retouch"], ["retouch_2025121923552922.webp", "retouch"], ["retouch_2025122000094742.webp", "retouch"], ["retouch_2025122418222272.webp", "retouch"], ["retouch_2025122419074707.webp", "retouch"], ["retouch_2026021103273205.webp", "retouch"], ["retouch_2026040804074634.webp", "retouch"], ["retouch_2026040805412801.webp", "retouch"], ["retouch_2026040805522852.webp", "retouch"], ["retouch_2026041014355436.webp", "retouch"], ["retouch_2026041014421639.webp", "retouch"], ["retouch_2026100500483316.webp", "retouch"], ["PXL_20250607_100151713.RAW-02.ORIGINAL (1).webp", "raw-frames"], ["PXL_20250707_132048236.RAW-01.COVER.webp", "raw-frames"], ["PXL_20250722_121904310.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250808_110804943.RAW-01.COVER (1).webp", "raw-frames"], ["PXL_20250809_095845683.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250812_115053629.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250814_114902051.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250815_124311582.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250819_074826056.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250828_100441691.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250901_114553015.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250902_092756348.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250902_112645500.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250903_114632215.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250904_113731750.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250904_113807115.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250904_123750525.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250913_105926161.RAW-02.ORIGINAL (1).webp", "raw-frames"], ["PXL_20250929_080436292.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20250929_080504319.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20251013_104327923.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20251013_104340295.RAW-02.ORIGINAL (1).webp", "raw-frames"], ["PXL_20251118_103452539.RAW-02.ORIGINAL.webp", "raw-frames"], ["PXL_20251226_012659829.RAW-01.COVER.webp", "raw-frames"], ["PXL_20260916_083331740.RAW-01.COVER.webp", "raw-frames"], ["PXL_20260916_102432299.RAW-01.COVER (1).webp", "raw-frames"], ["PXL_20260921_051255206.RAW-01.COVER.webp", "elsewhere"], ["PXL_20250616_053254478.webp", "elsewhere"], ["PXL_20260325_024251656 (1).webp", "elsewhere"], ["PXL_20260327_114612754.webp", "elsewhere"], ["PXL_20260418_093549321 (2).webp", "elsewhere"], ["PXL_20260802_114240201 (1).webp", "elsewhere"], ["PXL_20260825_124026721.webp", "elsewhere"], ["PXL_20260825_124028945.webp", "elsewhere"], ["PXL_20260826_093246918.webp", "elsewhere"], ["PXL_20260831_113118100 (1).webp", "elsewhere"], ["PXL_20260831_114907325.webp", "elsewhere"], ["PXL_20260831_123327690 (1).webp", "elsewhere"], ["PXL_20260902_125603784 (1) (1).webp", "elsewhere"], ["PXL_20260902_125649152 (1) (1).webp", "elsewhere"], ["PXL_20260903_105709100 (1).webp", "elsewhere"], ["PXL_20260907_124852650.webp", "elsewhere"], ["PXL_20260914_115636624 (1).webp", "elsewhere"], ["PXL_20260914_120308282 (1) (1).webp", "elsewhere"], ["PXL_20260914_120608983 (1).webp", "elsewhere"], ["PXL_20260914_120732838 (1) (1).webp", "elsewhere"], ["PXL_20260914_120732838 (2).webp", "elsewhere"], ["PXL_20260914_121539005 (1).webp", "elsewhere"], ["PXL_20260914_121602145 (1).webp", "elsewhere"], ["PXL_20260914_121707938 (1) (1).webp", "elsewhere"], ["PXL_20260915_194802510.webp", "elsewhere"], ["PXL_20261006_104155703 (1).webp", "elsewhere"], ["PXL_20261006_104450166 (1).webp", "elsewhere"]];
+      const photoSources = archiveCards.length ? Array.from(archiveCards).map(c => c.querySelector('img').getAttribute('src')) : FALLBACK_WALK_FRAMES.map(f => f[0]);
+      const photoCategories = archiveCards.length ? Array.from(archiveCards).map(c => c.dataset.category) : FALLBACK_WALK_FRAMES.map(f => f[1]);
       const imageCache = {};
       const walkGuideNote = document.getElementById('walk-guide-note');
       const pixelRouteButtons = document.querySelectorAll('[data-pixel-route]');
@@ -2058,7 +1614,6 @@
       window.addEventListener('pointerup', () => { isHolding = false; });
       window.addEventListener('pointercancel', () => { isHolding = false; });
     </script>
-  
     <script>
       (() => {
         const video = document.getElementById('custom-hero-video');
@@ -2075,56 +1630,6 @@
             if (heroMode === 'film' && !heroPaused) video.play().catch(() => {});
           }, 700);
         }, { once: true });
-      })();
-    </script>
-
-    <script>
-      // Best Picks: reuse the existing lightbox with per-frame title, Pixel note and Drive original.
-      (() => {
-        const modal = document.getElementById('lightbox-modal');
-        if (!modal) return;
-        const img = document.getElementById('lightbox-img');
-        const caption = document.getElementById('lightbox-caption');
-        const category = document.getElementById('lightbox-category');
-        const note = document.getElementById('lightbox-note');
-        const drive = document.getElementById('lightbox-drive-link');
-        const close = document.getElementById('lightbox-close');
-        document.querySelectorAll('.best-card').forEach(card => {
-          const open = () => {
-            img.src = encodeURI(card.dataset.bestSrc);
-            img.alt = card.querySelector('img').alt;
-            caption.textContent = card.dataset.bestTitle;
-            category.textContent = 'Best of ' + (card.dataset.bestYear || '2025') + ' · No. ' + String(card.dataset.bestSeq).padStart(2, '0');
-            note.textContent = card.dataset.bestNote;
-            drive.href = card.dataset.bestDrive;
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-            close.focus();
-          };
-          card.addEventListener('click', open);
-          card.addEventListener('keydown', e => {
-            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
-          });
-        });
-        const tabs = document.querySelectorAll('.best-year-tab');
-        tabs.forEach(tab => tab.addEventListener('click', () => {
-          const year = tab.dataset.bestYear;
-          tabs.forEach(t => {
-            const active = t === tab;
-            t.setAttribute('aria-selected', active ? 'true' : 'false');
-            t.classList.toggle('border-white/25', active);
-            t.classList.toggle('border-white/10', !active);
-          });
-          ['2024', '2025'].forEach(y => {
-            const grid = document.getElementById('best-grid-' + y);
-            if (!grid) return;
-            const show = y === year;
-            grid.classList.toggle('hidden', !show);
-            grid.classList.toggle('grid', show);
-          });
-          const grid = document.getElementById('best-grid-' + year);
-          if (grid) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }));
       })();
     </script>
   </body>
