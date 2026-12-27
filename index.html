@@ -288,8 +288,9 @@
 
           <div class="hidden md:flex items-center gap-8">
             <a href="#top" class="text-sm text-foreground transition-colors">Home</a>
-            <a href="#studio" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Collection</a>
             <a href="#about" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Philosophy</a>
+            <a href="#best-picks" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Best Picks</a>
+            <a href="#studio" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Collection</a>
             <a href="#journal" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Films</a>
             <a href="#reach-us" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Contact</a>
           </div>
@@ -325,8 +326,9 @@
         <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 max-w-7xl mx-auto">
           <div class="liquid-glass rounded-2xl bg-[#04151f]/90 backdrop-blur-xl p-6 flex flex-col gap-4 shadow-2xl">
             <a href="#top" class="mobile-nav-link text-base text-foreground hover:text-muted-foreground transition-colors py-1 border-b border-white/10">Home</a>
-            <a href="#studio" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Collection (99)</a>
             <a href="#about" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Philosophy</a>
+            <a href="#best-picks" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Best Picks</a>
+            <a href="#studio" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Collection (99)</a>
             <a href="#journal" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1 border-b border-white/10">Films</a>
             <a href="#reach-us" class="mobile-nav-link text-base text-muted-foreground hover:text-foreground transition-colors py-1">Contact</a>
           </div>
@@ -505,6 +507,154 @@
             </div>
             <span class="liquid-glass rounded-full px-4 py-1.5 text-xs">Original ↗</span>
           </figcaption>
+        </figure>
+      </div>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- FEATURED / BEST PICKS BY YEAR                                         -->
+    <!-- ===================================================================== -->
+    <section id="best-picks" class="max-w-7xl mx-auto px-6 sm:px-8 py-24 border-t border-white/10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-12">
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">Featured · Best Picks</p>
+          <h2 class="text-4xl sm:text-6xl font-normal tracking-tight text-foreground" style="font-family: 'Instrument Serif', serif;">
+            The best of <em class="not-italic text-muted-foreground">each year.</em>
+          </h2>
+        </div>
+        <p class="text-muted-foreground text-sm max-w-md">
+          A short list, kept apart from the full archive. Twenty-five frames from 2025 — the ones that stayed.
+        </p>
+      </div>
+
+      <!-- Year collection folders -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12" role="tablist" aria-label="Best picks by year">
+        <div class="relative overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[4/5] border border-white/10 bg-black/30 opacity-60" aria-disabled="true">
+          <div class="absolute inset-0 flex flex-col items-start justify-end p-6 bg-gradient-to-t from-black/70 via-transparent to-transparent">
+            <p class="text-xs uppercase tracking-widest text-muted-foreground">Best Picks</p>
+            <p class="text-4xl text-foreground" style="font-family: 'Instrument Serif', serif;">2024</p>
+            <p class="mt-1 text-xs text-white/70">Coming soon</p>
+          </div>
+        </div>
+        <button type="button" role="tab" aria-selected="true" data-best-year="2025" class="best-year-tab group relative overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[4/5] border border-white/25 bg-black/30 cursor-pointer text-left">
+          <img src="PXL_20250722_121904310.RAW-02.ORIGINAL.webp" alt="A boat with a bright red sail on a calm river, green banks beyond" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+          <span class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col items-start justify-end p-6">
+            <span class="text-xs uppercase tracking-widest text-white/70">Best Picks</span>
+            <span class="text-4xl text-foreground" style="font-family: 'Instrument Serif', serif;">2025</span>
+            <span class="mt-1 text-xs text-white/80">25 frames · Open below ↓</span>
+          </span>
+        </button>
+        <div class="relative overflow-hidden rounded-2xl aspect-[4/3] md:aspect-[4/5] border border-white/10 bg-black/30 opacity-60" aria-disabled="true">
+          <div class="absolute inset-0 flex flex-col items-start justify-end p-6 bg-gradient-to-t from-black/70 via-transparent to-transparent">
+            <p class="text-xs uppercase tracking-widest text-muted-foreground">Best Picks</p>
+            <p class="text-4xl text-foreground" style="font-family: 'Instrument Serif', serif;">2026</p>
+            <p class="mt-1 text-xs text-white/70">Coming soon</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Best of 2025 grid -->
+      <div id="best-grid-2025" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Red Sail" data-best-title="The Red Sail" data-best-note="Pixel’s note · The whole river is quiet, and then — red. Start here." data-best-drive="https://drive.google.com/file/d/1wAY7q3zezWTfPC5jcKBfpuSUKvZftuqK/view?usp=drivesdk" data-best-src="PXL_20250722_121904310.RAW-02.ORIGINAL.webp" data-best-seq="1">
+          <img src="PXL_20250722_121904310.RAW-02.ORIGINAL.webp" width="800" height="833" loading="lazy" decoding="async" alt="A boat with a bright red sail on a calm river, green banks beyond" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Red Sail</span><span>#01 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The River Above" data-best-title="The River Above" data-best-note="Pixel’s note · Another river, this one overhead. Stay a while." data-best-drive="https://drive.google.com/file/d/1ZH3AQ4LvSpzcPZRy30ce8-LWlT5b7MNq/view?usp=drivesdk" data-best-src="PXL_20251118_123319224.NIGHT.RAW-02.ORIGINAL (1).webp" data-best-seq="2">
+          <img src="PXL_20251118_123319224.NIGHT.RAW-02.ORIGINAL (1).webp" width="800" height="1064" loading="lazy" decoding="async" alt="The Milky Way arching over palm trees and dark treetops" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The River Above</span><span>#02 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Alone in the Green Hour" data-best-title="Alone in the Green Hour" data-best-note="Pixel’s note · One person, a whole field, and the light doing the rest." data-best-drive="https://drive.google.com/file/d/1c1QwtPUltSyQDNIOMXB60Lh0mJ5vnFBY/view?usp=drivesdk" data-best-src="retouch_2025090220123497.webp" data-best-seq="3">
+          <img src="retouch_2025090220123497.webp" width="800" height="999" loading="lazy" decoding="async" alt="A lone figure standing in a vast green field under a golden sunset sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Alone in the Green Hour</span><span>#03 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Jasmine After Dark" data-best-title="Jasmine After Dark" data-best-note="Pixel’s note · Small white stars, closer to the ground." data-best-drive="https://drive.google.com/file/d/16iVphoi0-E2Bu8RY1YPqsGEZTJJnO-5Y/view?usp=drivesdk" data-best-src="PXL_20250808_110804943.RAW-01.COVER (1).webp" data-best-seq="4">
+          <img src="PXL_20250808_110804943.RAW-01.COVER (1).webp" width="800" height="1062" loading="lazy" decoding="async" alt="Two white jasmine flowers among dark green leaves" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Jasmine After Dark</span><span>#04 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Where Light Gets In" data-best-title="Where Light Gets In" data-best-note="Pixel’s note · The forest, letting the morning in slowly." data-best-drive="https://drive.google.com/file/d/1kPr7ZBmMeoPhMpXpWGBClRnVKKi87Zy5/view?usp=drivesdk" data-best-src="retouch_2025101914422346.webp" data-best-seq="5">
+          <img src="retouch_2025101914422346.webp" width="800" height="450" loading="lazy" decoding="async" alt="Sunbeams cutting through tall trees in a green forest" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Where Light Gets In</span><span>#05 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Window Seat" data-best-title="The Window Seat" data-best-note="Pixel’s note · The best seat is always the one facing the green." data-best-drive="https://drive.google.com/file/d/1FD3JvNaRB9O_Znrhiv367n_eO0OxphMN/view?usp=drivesdk" data-best-src="retouch_2025080811315320.webp" data-best-seq="6">
+          <img src="retouch_2025080811315320.webp" width="800" height="460" loading="lazy" decoding="async" alt="A passenger reclining by a train window as green countryside rushes past" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Window Seat</span><span>#06 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Palms at Last Light" data-best-title="Palms at Last Light" data-best-note="Pixel’s note · The day leaving in its loudest colours." data-best-drive="https://drive.google.com/file/d/1GxhXKLGxngFdS14Y_b3us5dNYWV1ZHcR/view?usp=drivesdk" data-best-src="PXL_20250815_124311582.RAW-02.ORIGINAL.webp" data-best-seq="7">
+          <img src="PXL_20250815_124311582.RAW-02.ORIGINAL.webp" width="800" height="451" loading="lazy" decoding="async" alt="Palm trees silhouetted against a pink and orange sunset sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Palms at Last Light</span><span>#07 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Small Sun" data-best-title="Small Sun" data-best-note="Pixel’s note · A small sun that stayed in the garden." data-best-drive="https://drive.google.com/file/d/1bv6bxZc6PC5svk8kk2ZNG5zTNEcznxQz/view?usp=drivesdk" data-best-src="PXL_20251013_104340295.RAW-02.ORIGINAL (1).webp" data-best-seq="8">
+          <img src="PXL_20251013_104340295.RAW-02.ORIGINAL (1).webp" width="800" height="1064" loading="lazy" decoding="async" alt="A single yellow flower in sharp focus among green leaves" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Small Sun</span><span>#08 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open One Tree, Holding the Horizon" data-best-title="One Tree, Holding the Horizon" data-best-note="Pixel’s note · One tree, no colour, nothing to hide behind." data-best-drive="https://drive.google.com/file/d/1u-sZAxvvR9DBCk1ILGZx9EEBVJB6JblM/view?usp=drivesdk" data-best-src="PXL_20250707_132048236.RAW-01.COVER.webp" data-best-seq="9">
+          <img src="PXL_20250707_132048236.RAW-01.COVER.webp" width="800" height="449" loading="lazy" decoding="async" alt="Black and white silhouette of a lone tree on a ridge under a cloudy sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">One Tree, Holding the Horizon</span><span>#09 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Between Shelves" data-best-title="Between Shelves" data-best-note="Pixel’s note · Quiet rooms have their own kind of light." data-best-drive="https://drive.google.com/file/d/1XGpBIqsT02K5ynHLujfOYk3aH8Un3bud/view?usp=drivesdk" data-best-src="retouch_2025121923292344.webp" data-best-seq="10">
+          <img src="retouch_2025121923292344.webp" width="800" height="801" loading="lazy" decoding="async" alt="A young man reading while standing between tall library bookshelves" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Between Shelves</span><span>#10 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open A Cloud Over Green" data-best-title="A Cloud Over Green" data-best-note="Pixel’s note · Green below, gold above. The field is showing off." data-best-drive="https://drive.google.com/file/d/1AIJrNZt2otPchOmFLdHNXKJfcaHjHnBD/view?usp=drivesdk" data-best-src="PXL_20250904_113807115.RAW-02.ORIGINAL.webp" data-best-seq="11">
+          <img src="PXL_20250904_113807115.RAW-02.ORIGINAL.webp" width="800" height="800" loading="lazy" decoding="async" alt="Golden cloud over a green paddy field under a deep blue sky, branches overhead" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">A Cloud Over Green</span><span>#11 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Rain of Stars" data-best-title="Rain of Stars" data-best-note="Pixel’s note · The sky was moving the whole time. This is what patience looks like." data-best-drive="https://drive.google.com/file/d/1TsDOZXgmbexh4bsfXOOxZX0c1iAgAMCM/view?usp=drivesdk" data-best-src="IMG_20251207_002022_533.webp" data-best-seq="12">
+          <img src="IMG_20251207_002022_533.webp" width="800" height="800" loading="lazy" decoding="async" alt="Star trails streaking over dark treetops against a deep teal night sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Rain of Stars</span><span>#12 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Landing" data-best-title="Landing" data-best-note="Pixel’s note · Caught half a second before arrival." data-best-drive="https://drive.google.com/file/d/1yeSZxvQjsSEPf2u6JLd3wCMSTKYbX9nM/view?usp=drivesdk" data-best-src="retouch_2025092623110467.webp" data-best-seq="13">
+          <img src="retouch_2025092623110467.webp" width="800" height="800" loading="lazy" decoding="async" alt="A pigeon with wings spread landing on a weathered concrete ledge" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Landing</span><span>#13 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Pond Keeps the Sunset" data-best-title="The Pond Keeps the Sunset" data-best-note="Pixel’s note · The sky left, the pond kept the colours." data-best-drive="https://drive.google.com/file/d/1rIKFDciDyo46V5Aq5uEhWdpQ9e2fCr7_/view?usp=drivesdk" data-best-src="retouch_2025122419074707.webp" data-best-seq="14">
+          <img src="retouch_2025122419074707.webp" width="800" height="450" loading="lazy" decoding="async" alt="Sunset colours reflected in a pond beside green fields and trees" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Pond Keeps the Sunset</span><span>#14 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Fallen, Still White" data-best-title="Fallen, Still White" data-best-note="Pixel’s note · It fell, and the light found it anyway." data-best-drive="https://drive.google.com/file/d/116sqllfd-kFr3hyrdJxhfOQk5wIowvww/view?usp=drivesdk" data-best-src="retouch_2025061216201478.webp" data-best-seq="15">
+          <img src="retouch_2025061216201478.webp" width="800" height="493" loading="lazy" decoding="async" alt="A fallen white flower resting on earth beneath sunlit green leaves" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Fallen, Still White</span><span>#15 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open After the Lesson" data-best-title="After the Lesson" data-best-note="Pixel’s note · Everyone left. The light stayed for one more lesson." data-best-drive="https://drive.google.com/file/d/1Ip_0Xpby77UJCvMDiTt3F8OjCIu7d_vc/view?usp=drivesdk" data-best-src="retouch_2025121923330605.webp" data-best-seq="16">
+          <img src="retouch_2025121923330605.webp" width="800" height="462" loading="lazy" decoding="async" alt="A student sitting alone at classroom desks in warm window light" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">After the Lesson</span><span>#16 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Sky, Framed by Leaves" data-best-title="The Sky, Framed by Leaves" data-best-note="Pixel’s note · Look up first. The leaves already built the frame." data-best-drive="https://drive.google.com/file/d/1NeNwhSLdGB8t4ETRPfKqjQxflx_j071m/view?usp=drivesdk" data-best-src="PXL_20250607_100151713.RAW-02.ORIGINAL (1).webp" data-best-seq="17">
+          <img src="PXL_20250607_100151713.RAW-02.ORIGINAL (1).webp" width="800" height="1064" loading="lazy" decoding="async" alt="Looking up through tree canopy and a bare branch into a bright blue sky" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Sky, Framed by Leaves</span><span>#17 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Lights Across the Water" data-best-title="Lights Across the Water" data-best-note="Pixel’s note · The city, far enough away to be gentle." data-best-drive="https://drive.google.com/file/d/1VAw2haCSrlwZLYJzJEHvjqlq_bkk24xj/view?usp=drivesdk" data-best-src="retouch_2025070814532448.webp" data-best-seq="18">
+          <img src="retouch_2025070814532448.webp" width="800" height="450" loading="lazy" decoding="async" alt="Distant city lights and a lit tower reflected on dark water at night" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Lights Across the Water</span><span>#18 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Village Road" data-best-title="The Village Road" data-best-note="Pixel’s note · Every village road is a tunnel of green at noon." data-best-drive="https://drive.google.com/file/d/1JYT8e9-afM4vOVNNzUgiExBCbCLm9Hy-/view?usp=drivesdk" data-best-src="retouch_2025121923354808.webp" data-best-seq="19">
+          <img src="retouch_2025121923354808.webp" width="800" height="1065" loading="lazy" decoding="async" alt="A shaded village road winding through dense green trees" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Village Road</span><span>#19 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Two Skies" data-best-title="Two Skies" data-best-note="Pixel’s note · Two skies in one frame — the seam is part of the story." data-best-drive="https://drive.google.com/file/d/165rklJpdxlBvMYdbzNOctQXOwwF5KVOJ/view?usp=drivesdk" data-best-src="retouch_2025090420010142.webp" data-best-seq="20">
+          <img src="retouch_2025090420010142.webp" width="800" height="601" loading="lazy" decoding="async" alt="A golden cloud against deep blue sky, split by a diagonal edit and power lines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Two Skies</span><span>#20 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Still Water, Twice the Trees" data-best-title="Still Water, Twice the Trees" data-best-note="Pixel’s note · The pond kept a second copy of the trees." data-best-drive="https://drive.google.com/file/d/14nRsUfFcCtKXQbfGJwFAkDf58GR5_lVq/view?usp=drivesdk" data-best-src="PXL_20251118_103452539.RAW-02.ORIGINAL.webp" data-best-seq="21">
+          <img src="PXL_20251118_103452539.RAW-02.ORIGINAL.webp" width="800" height="602" loading="lazy" decoding="async" alt="Trees reflected in a still pond at the edge of a field" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Still Water, Twice the Trees</span><span>#21 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Two Friends, One Room" data-best-title="Two Friends, One Room" data-best-note="Pixel’s note · Not posed. Just the room, as it was." data-best-drive="https://drive.google.com/file/d/1RLV9dTJSEI8JhA7Gisel0cgLfIYLFdJn/view?usp=drivesdk" data-best-src="retouch_2025121923484988.webp" data-best-seq="22">
+          <img src="retouch_2025121923484988.webp" width="800" height="1062" loading="lazy" decoding="async" alt="Two young men sitting and talking in a dim, grainy room" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Two Friends, One Room</span><span>#22 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Dusk Over the Field" data-best-title="Dusk Over the Field" data-best-note="Pixel’s note · The field turning blue, one figure still in it." data-best-drive="https://drive.google.com/file/d/1SdgnfciN11K_QT92KlFWUVw7mO8fsV8k/view?usp=drivesdk" data-best-src="retouch_2025122418222272.webp" data-best-seq="23">
+          <img src="retouch_2025122418222272.webp" width="800" height="450" loading="lazy" decoding="async" alt="A lone figure and a small banana tree in a teal dusk field" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Dusk Over the Field</span><span>#23 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open Birds, Leaving Quietly" data-best-title="Birds, Leaving Quietly" data-best-note="Pixel’s note · Almost empty. That is the point." data-best-drive="https://drive.google.com/file/d/1qPdxBWuvVtiYrBiprNGxjB88cwEyB8GS/view?usp=drivesdk" data-best-src="PXL_20251226_012659829.RAW-01.COVER.webp" data-best-seq="24">
+          <img src="PXL_20251226_012659829.RAW-01.COVER.webp" width="800" height="450" loading="lazy" decoding="async" alt="Small birds scattered across a pale sky above a dark tree silhouette, black and white" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">Birds, Leaving Quietly</span><span>#24 ↗</span></figcaption>
+        </figure>
+        <figure class="best-card group relative overflow-hidden rounded-xl aspect-[4/5] bg-black/25 cursor-pointer border border-white/10" tabindex="0" role="button" aria-label="Open The Year, Cut Out" data-best-title="The Year, Cut Out" data-best-note="Pixel’s note · The year, cut out and pasted back together." data-best-drive="https://drive.google.com/file/d/1UF6pmLY7kXOsotVSaH_lUTJ53VZF7LXI/view?usp=drivesdk" data-best-src="https://drive.google.com/thumbnail?id=1UF6pmLY7kXOsotVSaH_lUTJ53VZF7LXI&amp;sz=w800" data-best-seq="25">
+          <img src="https://drive.google.com/thumbnail?id=1UF6pmLY7kXOsotVSaH_lUTJ53VZF7LXI&amp;sz=w800" width="800" height="450" loading="lazy" decoding="async" alt="A graphic collage of a man with arms spread over strips of landscape photographs" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+          <figcaption class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-300 flex items-end justify-between p-3.5 text-[11px] text-white"><span class="bg-white/15 backdrop-blur-sm px-2 py-0.5 rounded">The Year, Cut Out</span><span>#25 ↗</span></figcaption>
         </figure>
       </div>
     </section>
@@ -1845,6 +1995,41 @@
             if (heroMode === 'film' && !heroPaused) video.play().catch(() => {});
           }, 700);
         }, { once: true });
+      })();
+    </script>
+
+    <script>
+      // Best Picks: reuse the existing lightbox with per-frame title, Pixel note and Drive original.
+      (() => {
+        const modal = document.getElementById('lightbox-modal');
+        if (!modal) return;
+        const img = document.getElementById('lightbox-img');
+        const caption = document.getElementById('lightbox-caption');
+        const category = document.getElementById('lightbox-category');
+        const note = document.getElementById('lightbox-note');
+        const drive = document.getElementById('lightbox-drive-link');
+        const close = document.getElementById('lightbox-close');
+        document.querySelectorAll('.best-card').forEach(card => {
+          const open = () => {
+            img.src = encodeURI(card.dataset.bestSrc);
+            img.alt = card.querySelector('img').alt;
+            caption.textContent = card.dataset.bestTitle;
+            category.textContent = 'Best of 2025 · No. ' + String(card.dataset.bestSeq).padStart(2, '0');
+            note.textContent = card.dataset.bestNote;
+            drive.href = card.dataset.bestDrive;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            close.focus();
+          };
+          card.addEventListener('click', open);
+          card.addEventListener('keydown', e => {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+          });
+        });
+        const tab = document.querySelector('.best-year-tab[data-best-year="2025"]');
+        if (tab) tab.addEventListener('click', () => {
+          document.getElementById('best-grid-2025').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
       })();
     </script>
   </body>
