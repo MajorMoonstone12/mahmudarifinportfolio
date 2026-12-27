@@ -6,6 +6,7 @@
     <meta name="description" content="The best frames of each year by Mahmud Arifin — Best of 2024 and Best of 2025." />
     <meta name="author" content="Mahmud Arifin" />
     <meta name="theme-color" content="#003a50" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" href="/favicon-transparent.png" />
     <title>Best Picks — Mahmud Arifin</title>
 
@@ -193,9 +194,6 @@
         opacity: 1;
       }
 
-      .hero-reel-progress {
-        transition: width 0.25s linear;
-      }
 
       .js .story-frame {
         opacity: 0;
@@ -208,7 +206,6 @@
         transform: translateY(0);
       }
       #top[data-hero-mode="film"] .cinema-slide,
-      #top[data-hero-paused="true"] .cinema-slide { animation-play-state: paused; }
       @media (prefers-reduced-motion: reduce) {
         .cinema-slide { animation: none; }
         .story-frame { opacity: 1; transform: none; transition: none; }
@@ -229,7 +226,19 @@
     <div id="top" class="relative w-full overflow-hidden bg-[#04151f]">
       <header class="w-full relative z-20">
         <nav class="relative z-10 flex flex-row items-center justify-between px-6 sm:px-8 py-6 max-w-7xl mx-auto">
-          <a href="../" class="text-3xl tracking-tight text-foreground" style="font-family: 'Instrument Serif', serif;">MA<span>•</span>AR</a>
+          <a href="../" aria-label="Mahmud Arifin — home" class="flex items-center gap-3">
+            <svg width="40" height="40" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="shrink-0">
+              <title>MA monogram</title>
+              <path d="M9 50 V15 L23 31 L37 15 V50" stroke="#D97757" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M37 50 L46.5 23 L56 50" stroke="#E8916F" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M41.5 40.5 H51.5" stroke="#F3E9D2" stroke-width="5" stroke-linecap="round"/>
+              <path d="M54 5 L55.6 9.4 L60 11 L55.6 12.6 L54 17 L52.4 12.6 L48 11 L52.4 9.4 Z" fill="#D97757"/>
+            </svg>
+            <span class="hidden sm:block leading-none">
+              <span class="block text-lg tracking-tight text-foreground" style="font-family: 'Instrument Serif', serif;">Mahmud Arifin</span>
+              <span class="mt-1 block text-[10px] uppercase tracking-[0.22em] text-muted-foreground">Visual Stories</span>
+            </span>
+          </a>
           <div class="hidden md:flex items-center gap-8">
             <a href="../" class="text-sm text-muted-foreground hover:text-foreground transition-colors">Home</a>
             <a href="../best-picks/" class="text-sm text-foreground transition-colors">Best Picks</a>
