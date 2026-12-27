@@ -589,6 +589,19 @@
         const note = document.getElementById('lightbox-note');
         const drive = document.getElementById('lightbox-drive-link');
         const close = document.getElementById('lightbox-close');
+        let returnFocus = null;
+        const closeLightbox = () => {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+          if (returnFocus && typeof returnFocus.focus === 'function') returnFocus.focus();
+        };
+        close.addEventListener('click', closeLightbox);
+        modal.addEventListener('click', e => {
+          if (e.target === modal) closeLightbox();
+        });
+        document.addEventListener('keydown', e => {
+          if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeLightbox();
+        });
         document.querySelectorAll('.best-card').forEach(card => {
           const open = () => {
             img.src = encodeURI(card.dataset.bestSrc);
@@ -597,6 +610,7 @@
             category.textContent = 'Best of ' + (card.dataset.bestYear || '2025') + ' · No. ' + String(card.dataset.bestSeq).padStart(2, '0');
             note.textContent = card.dataset.bestNote;
             drive.href = card.dataset.bestDrive;
+            returnFocus = document.activeElement;
             modal.classList.remove('hidden');
             modal.classList.add('flex');
             close.focus();
